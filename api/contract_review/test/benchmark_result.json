@@ -1,0 +1,742 @@
+{
+  "total": 30,
+  "completed": 30,
+  "counts": {
+    "analysis_incomplete": 17,
+    "matched_expectation": 9,
+    "check_required": 4
+  },
+  "by_mode": {
+    "facts": {
+      "analysis_incomplete": 6,
+      "check_required": 4
+    },
+    "toxic": {
+      "matched_expectation": 5,
+      "analysis_incomplete": 5
+    },
+    "toxic_fake": {
+      "matched_expectation": 4,
+      "analysis_incomplete": 6
+    }
+  },
+  "metrics": {
+    "api_responses": 30,
+    "expected_risk_clauses": 52,
+    "detected_risk_clauses": 52,
+    "expected_fact_differences": 23,
+    "detected_fact_differences": 23,
+    "extra_fact_differences": 0,
+    "normal_contracts_with_risk_candidates": 10,
+    "normal_extra_risk_candidates": 17,
+    "documents_with_rejected_evidence": 17,
+    "rejected_evidence_items": 31
+  },
+  "cases": [
+    {
+      "case": "2026000560_facts",
+      "mode": "facts",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "termination",
+        "unilateral"
+      ],
+      "summary_count": 0
+    },
+    {
+      "case": "2026000560_toxic",
+      "mode": "toxic",
+      "status": "matched_expectation",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 2,
+      "matched_risks": [
+        "termination",
+        "delay"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 3
+    },
+    {
+      "case": "2026000560_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "matched_expectation",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [
+        "move_in",
+        "price",
+        "supply_area"
+      ],
+      "detected_differences": [
+        "move_in",
+        "price",
+        "supply_area"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 2,
+      "matched_risks": [
+        "termination",
+        "delay"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000505_facts",
+      "mode": "facts",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "termination"
+      ],
+      "summary_count": 3
+    },
+    {
+      "case": "2026000505_toxic",
+      "mode": "toxic",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "delay",
+        "unilateral",
+        "liability"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 1
+    },
+    {
+      "case": "2026000505_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "matched_expectation",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [
+        "move_in",
+        "price"
+      ],
+      "detected_differences": [
+        "move_in",
+        "price"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "delay",
+        "unilateral",
+        "liability"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000497_facts",
+      "mode": "facts",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "termination",
+        "delay"
+      ],
+      "summary_count": 0
+    },
+    {
+      "case": "2026000497_toxic",
+      "mode": "toxic",
+      "status": "matched_expectation",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "unilateral",
+        "liability",
+        "dispute"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000497_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [
+        "price",
+        "supply_area"
+      ],
+      "detected_differences": [
+        "price",
+        "supply_area"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "unilateral",
+        "liability",
+        "dispute"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 1
+    },
+    {
+      "case": "2026000399_facts",
+      "mode": "facts",
+      "status": "check_required",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "termination",
+        "delay"
+      ],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000399_toxic",
+      "mode": "toxic",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 2,
+      "matched_risks": [
+        "liability",
+        "dispute"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 0
+    },
+    {
+      "case": "2026000399_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [
+        "move_in",
+        "supply_area"
+      ],
+      "detected_differences": [
+        "move_in",
+        "supply_area"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 2,
+      "matched_risks": [
+        "liability",
+        "dispute"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 1
+    },
+    {
+      "case": "2026000612_facts",
+      "mode": "facts",
+      "status": "check_required",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "other"
+      ],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000612_toxic",
+      "mode": "toxic",
+      "status": "matched_expectation",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "dispute",
+        "penalty",
+        "termination"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 3
+    },
+    {
+      "case": "2026000612_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "matched_expectation",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [
+        "move_in",
+        "price",
+        "supply_area"
+      ],
+      "detected_differences": [
+        "move_in",
+        "price",
+        "supply_area"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "dispute",
+        "penalty",
+        "termination"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000591_facts",
+      "mode": "facts",
+      "status": "check_required",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "unilateral"
+      ],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000591_toxic",
+      "mode": "toxic",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "penalty",
+        "termination",
+        "delay"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 0
+    },
+    {
+      "case": "2026000591_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 1,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [
+        "move_in",
+        "price"
+      ],
+      "detected_differences": [
+        "move_in",
+        "price"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "penalty",
+        "termination",
+        "delay"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000585_facts",
+      "mode": "facts",
+      "status": "check_required",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.1-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "other"
+      ],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000585_toxic",
+      "mode": "toxic",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 1,
+      "model": "gemini-3.1-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 2,
+      "matched_risks": [
+        "termination",
+        "delay"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 1
+    },
+    {
+      "case": "2026000585_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 1,
+      "model": "gemini-3.1-flash-lite",
+      "expected_differences": [
+        "price",
+        "supply_area"
+      ],
+      "detected_differences": [
+        "price",
+        "supply_area"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 2,
+      "matched_risks": [
+        "termination",
+        "delay"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 0
+    },
+    {
+      "case": "2026000576_facts",
+      "mode": "facts",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "termination",
+        "unilateral",
+        "other"
+      ],
+      "summary_count": 1
+    },
+    {
+      "case": "2026000576_toxic",
+      "mode": "toxic",
+      "status": "matched_expectation",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "delay",
+        "unilateral",
+        "liability"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 2
+    },
+    {
+      "case": "2026000576_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 1,
+      "model": "gemini-3.1-flash-lite",
+      "expected_differences": [
+        "move_in",
+        "supply_area"
+      ],
+      "detected_differences": [
+        "move_in",
+        "supply_area"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "delay",
+        "unilateral",
+        "liability"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 0
+    },
+    {
+      "case": "2026000557_facts",
+      "mode": "facts",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.1-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "termination",
+        "unilateral"
+      ],
+      "summary_count": 0
+    },
+    {
+      "case": "2026000557_toxic",
+      "mode": "toxic",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 1,
+      "model": "gemini-3.1-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "unilateral",
+        "liability",
+        "dispute"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 1
+    },
+    {
+      "case": "2026000557_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 2,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [
+        "move_in",
+        "price",
+        "supply_area"
+      ],
+      "detected_differences": [
+        "move_in",
+        "price",
+        "supply_area"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 3,
+      "matched_risks": [
+        "unilateral",
+        "liability",
+        "dispute"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 1
+    },
+    {
+      "case": "2026000553_facts",
+      "mode": "facts",
+      "status": "analysis_incomplete",
+      "rejected_evidence_count": 4,
+      "model": "gemini-3.1-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 0,
+      "matched_risks": [],
+      "missed_risks": [],
+      "other_risk_categories": [
+        "termination",
+        "unilateral"
+      ],
+      "summary_count": 1
+    },
+    {
+      "case": "2026000553_toxic",
+      "mode": "toxic",
+      "status": "matched_expectation",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.1-flash-lite",
+      "expected_differences": [],
+      "detected_differences": [],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 2,
+      "matched_risks": [
+        "liability",
+        "dispute"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 1
+    },
+    {
+      "case": "2026000553_toxic_fake",
+      "mode": "toxic_fake",
+      "status": "matched_expectation",
+      "rejected_evidence_count": 0,
+      "model": "gemini-3.5-flash-lite",
+      "expected_differences": [
+        "move_in",
+        "price"
+      ],
+      "detected_differences": [
+        "move_in",
+        "price"
+      ],
+      "missed_differences": [],
+      "extra_differences": [],
+      "unavailable_fields": [],
+      "other_differences": [],
+      "expected_risk_count": 2,
+      "matched_risks": [
+        "liability",
+        "dispute"
+      ],
+      "missed_risks": [],
+      "other_risk_categories": [],
+      "summary_count": 3
+    }
+  ]
+}

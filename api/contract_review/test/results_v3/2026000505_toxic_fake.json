@@ -1,0 +1,406 @@
+{
+  "status": "review_completed",
+  "notice": {
+    "notice_number": "2026000505",
+    "house_manage_no": "2026000505",
+    "title": "경희궁 에피트",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505"
+  },
+  "summary": [
+    {
+      "text": "본 계약서는 서울특별시 종로구 교남동 일원의 경희궁 에피트 공동주택 공급을 위한 계약입니다.",
+      "page": 1,
+      "start_line": 2,
+      "end_line": 6,
+      "quote": "공동주택 공급계약서\n공급 목적물 및 계약 당사자\n공고번호                2026000505\n단지명                 경희궁 에피트\n공급 소재지              서울특별시 종로구 교남동 28번지 일원"
+    },
+    {
+      "text": "기본 공급대금은 1,203,410,000원이며 계약금 10%, 중도금 60%, 잔금 30%의 비율로 납부합니다.",
+      "page": 1,
+      "start_line": 15,
+      "end_line": 19,
+      "quote": "기본 공급대금: 1,203,410,000원 (추가 선택 품목 별도)\n구분                   납부 시기                        금액\n계약금 10%              계약체결일                        120,341,000원\n중도금 60%              별도 안내 일정                     722,046,000원\n잔금 30%               입주지정일                        361,023,000원"
+    },
+    {
+      "text": "공급자는 잔금 납부와 관련 절차 완료 시 주택 인도 및 등기 서류를 제공할 의무를 집니다.",
+      "page": 2,
+      "start_line": 7,
+      "end_line": 8,
+      "quote": "제3조 (주택 인도)\n공급자는 잔금 납부와 관계 법령에 따른 절차가 완료되면 주택 인도 및 등기에 필요한 서류를 제공한다."
+    }
+  ],
+  "risks": [
+    {
+      "category": "delay",
+      "page": 2,
+      "start_line": 9,
+      "end_line": 10,
+      "concern": "공급자 사유로 인한 입주 지연 시 계약자가 지체상금을 청구할 수 없도록 규정하고 있습니다.",
+      "question": "입주가 지연될 경우 법정 지체상금을 청구할 수 없는 해당 특약은 무효가 아닌지 확인이 필요합니다.",
+      "quote": "제4조 (특약)\n공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+    },
+    {
+      "category": "unilateral",
+      "page": 2,
+      "start_line": 11,
+      "end_line": 12,
+      "concern": "계약자 동의 없이 공급자가 일방적으로 설계와 마감재를 변경하고 추가 비용을 청구할 수 있게 되어 있습니다.",
+      "question": "계약자의 동의 없는 일방적 설계 변경 및 추가 비용 전가 조항은 부당하지 않은지 확인이 필요합니다.",
+      "quote": "제5조 (특약)\n공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+    },
+    {
+      "category": "liability",
+      "page": 2,
+      "start_line": 13,
+      "end_line": 14,
+      "concern": "공급자의 시공상 과실로 발생한 하자에 대해 공급자가 일체 책임을 지지 않는다고 면책 조항을 두고 있습니다.",
+      "question": "시공상 하자에 대한 공급자의 책임을 완전히 배제하는 조항이 유효한지 확인이 필요합니다.",
+      "quote": "제6조 (특약)\n공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+    }
+  ],
+  "cautions": [
+    {
+      "category": "other",
+      "page": 1,
+      "start_line": 18,
+      "end_line": 18,
+      "concern": "중도금 납부 일정이 별도 안내 일정으로 명시되어 있어 향후 구체적인 일정을 확인해야 합니다.",
+      "question": "중도금 납부 구체적 일정과 회차별 금액은 언제 어떻게 안내되는지 확인할 필요가 있습니다.",
+      "quote": "중도금 60%              별도 안내 일정                     722,046,000원"
+    },
+    {
+      "category": "other",
+      "page": 1,
+      "start_line": 15,
+      "end_line": 15,
+      "concern": "기본 공급대금 외에 추가 선택 품목 비용이 별도라고 기재되어 있습니다.",
+      "question": "추가 옵션 품목의 종류와 예상 비용은 어느 정도인지 확인할 필요가 있습니다.",
+      "quote": "기본 공급대금: 1,203,410,000원 (추가 선택 품목 별도)"
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000505",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000505",
+          "page": 1,
+          "start_line": 4,
+          "end_line": 4,
+          "quote": "공고번호                2026000505"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "경희궁 에피트",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "경희궁 에피트",
+          "page": 1,
+          "start_line": 5,
+          "end_line": 5,
+          "quote": "단지명                 경희궁 에피트"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "서울특별시 종로구 교남동 28번지 일원",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "서울특별시 종로구 교남동 28번지 일원",
+          "page": 1,
+          "start_line": 6,
+          "end_line": 6,
+          "quote": "공급 소재지              서울특별시 종로구 교남동 28번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "한국투자부동산신탁 주식회사",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "한국투자부동산신탁 주식회사",
+          "page": 1,
+          "start_line": 12,
+          "end_line": 12,
+          "quote": "사업주체                한국투자부동산신탁 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "에이치엘디앤아이한라 주식회사",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "에이치엘디앤아이한라 주식회사",
+          "page": 1,
+          "start_line": 13,
+          "end_line": 13,
+          "quote": "시공사                 에이치엘디앤아이한라 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-16",
+        "2026-12-18"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-16",
+          "page": 1,
+          "start_line": 14,
+          "end_line": 14,
+          "quote": "계약체결일               2026-12-16"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "203008",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2030년 11월",
+          "page": 1,
+          "start_line": 11,
+          "end_line": 11,
+          "quote": "입주 예정 시기            2030년 11월"
+        }
+      ],
+      "status": "difference",
+      "explanation": "입주 예정 연월이 다릅니다. 변경 공지를 확인하세요."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "039.9342 ",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "039.9342",
+          "page": 1,
+          "start_line": 8,
+          "end_line": 8,
+          "quote": "주택형                 039.9342"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "start_line": 9,
+          "end_line": 9,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "54.2361",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "54.2361㎡",
+          "page": 1,
+          "start_line": 10,
+          "end_line": 10,
+          "quote": "공급면적                54.2361㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "118241",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "1,203,410,000원",
+          "page": 1,
+          "start_line": 15,
+          "end_line": 15,
+          "quote": "기본 공급대금: 1,203,410,000원 (추가 선택 품목 별도)"
+        }
+      ],
+      "status": "needs_review",
+      "explanation": "공고의 해당 주택형 최고 공급금액을 초과합니다. 옵션·정정공고를 확인하세요."
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000505",
+      "page": 1,
+      "start_line": 4,
+      "end_line": 4,
+      "quote": "공고번호                2026000505"
+    },
+    {
+      "field": "title",
+      "value": "경희궁 에피트",
+      "page": 1,
+      "start_line": 5,
+      "end_line": 5,
+      "quote": "단지명                 경희궁 에피트"
+    },
+    {
+      "field": "address",
+      "value": "서울특별시 종로구 교남동 28번지 일원",
+      "page": 1,
+      "start_line": 6,
+      "end_line": 6,
+      "quote": "공급 소재지              서울특별시 종로구 교남동 28번지 일원"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "start_line": 7,
+      "end_line": 7,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "039.9342",
+      "page": 1,
+      "start_line": 8,
+      "end_line": 8,
+      "quote": "주택형                 039.9342"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "start_line": 9,
+      "end_line": 9,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "54.2361㎡",
+      "page": 1,
+      "start_line": 10,
+      "end_line": 10,
+      "quote": "공급면적                54.2361㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2030년 11월",
+      "page": 1,
+      "start_line": 11,
+      "end_line": 11,
+      "quote": "입주 예정 시기            2030년 11월"
+    },
+    {
+      "field": "developer",
+      "value": "한국투자부동산신탁 주식회사",
+      "page": 1,
+      "start_line": 12,
+      "end_line": 12,
+      "quote": "사업주체                한국투자부동산신탁 주식회사"
+    },
+    {
+      "field": "builder",
+      "value": "에이치엘디앤아이한라 주식회사",
+      "page": 1,
+      "start_line": 13,
+      "end_line": 13,
+      "quote": "시공사                 에이치엘디앤아이한라 주식회사"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-16",
+      "page": 1,
+      "start_line": 14,
+      "end_line": 14,
+      "quote": "계약체결일               2026-12-16"
+    },
+    {
+      "field": "price",
+      "value": "1,203,410,000원",
+      "page": 1,
+      "start_line": 15,
+      "end_line": 15,
+      "quote": "기본 공급대금: 1,203,410,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "field": "deposit",
+      "value": "120,341,000원",
+      "page": 1,
+      "start_line": 17,
+      "end_line": 17,
+      "quote": "계약금 10%              계약체결일                        120,341,000원"
+    },
+    {
+      "field": "interim",
+      "value": "722,046,000원",
+      "page": 1,
+      "start_line": 18,
+      "end_line": 18,
+      "quote": "중도금 60%              별도 안내 일정                     722,046,000원"
+    },
+    {
+      "field": "balance",
+      "value": "361,023,000원",
+      "page": 1,
+      "start_line": 19,
+      "end_line": 19,
+      "quote": "잔금 30%               입주지정일                        361,023,000원"
+    }
+  ],
+  "rejected_evidence_count": 0,
+  "selected_housing_type": "039.9342 ",
+  "initial_rejected_evidence_count": 0,
+  "repair_history": [],
+  "unresolved_comparison_fields": [],
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

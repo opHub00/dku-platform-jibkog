@@ -1,0 +1,309 @@
+{
+  "status": "manual_review",
+  "notice": {
+    "notice_number": "2026000557",
+    "house_manage_no": "2026000557",
+    "title": "제일풍경채 광주 포에듀",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000557&pblancNo=2026000557"
+  },
+  "summary": [
+    {
+      "text": "공급자와 계약자 간의 주택 공급 절차 및 대금 납부 의무를 규정하고 있습니다.",
+      "page": 2,
+      "quote": "공급자와 계약자는 앞 페이지에 표시된 주택의 공급 및 대금 납부 조건을 정한다."
+    }
+  ],
+  "risks": [
+    {
+      "category": "unilateral",
+      "page": 2,
+      "quote": "공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다.",
+      "concern": "사업주체가 계약자의 동의 없이 일방적으로 설계나 마감재를 변경하고 추가 비용을 부담시킬 수 있는 조항입니다.",
+      "question": "설계 및 마감재 변경 시 계약자의 동의 절차나 비용 부담 범위가 구체적으로 어떻게 제한되는지 확인이 필요합니다."
+    },
+    {
+      "category": "liability",
+      "page": 2,
+      "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다.",
+      "concern": "시공상 하자에 대해 사업주체의 책임 범위를 전면적으로 배제하고 있습니다.",
+      "question": "공동주택관리법 등에 따른 사업주체의 하자 보수 의무와 배치되지 않는지, 법적 하자 담보 책임이 유효한지 확인이 필요합니다."
+    },
+    {
+      "category": "dispute",
+      "page": 2,
+      "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다.",
+      "concern": "계약자의 정당한 법적 권리 행사인 이의 제기 및 소송 제기권을 사전에 포기하도록 유도하고 있습니다.",
+      "question": "해당 조항이 소비자의 권리를 과도하게 제한하여 계약의 목적 달성에 영향을 미치는지 재고가 필요합니다."
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000557",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000557",
+          "page": 1,
+          "quote": "공고번호                2026000557"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "제일풍경채 광주 포에듀",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "제일풍경채 광주 포에듀",
+          "page": 1,
+          "quote": "단지명                 제일풍경채 광주 포에듀"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+          "page": 1,
+          "quote": "공급 소재지              경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "주식회사 브랜드뉴탄벌",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "주식회사 브랜드뉴탄벌",
+          "page": 1,
+          "quote": "사업주체                주식회사 브랜드뉴탄벌"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "제일건설 주식회사",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "제일건설 주식회사",
+          "page": 1,
+          "quote": "시공사                 제일건설 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-07",
+          "page": 1,
+          "quote": "계약체결일               2026-12-07"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "202911",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2029년 11월",
+          "page": 1,
+          "quote": "입주 예정 시기            2029년 11월"
+        }
+      ],
+      "status": "matched",
+      "explanation": "입주 예정 연월이 일치합니다."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "084.9904A",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "084.9904A",
+          "page": 1,
+          "quote": "주택형                 084.9904A"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "111.9429",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "111.9429㎡",
+          "page": 1,
+          "quote": "공급면적                111.9429㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "69100",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "691,000,000원",
+          "page": 1,
+          "quote": "기본 공급대금: 691,000,000원"
+        }
+      ],
+      "status": "within_maximum",
+      "explanation": "최고 공급금액 이내입니다. 동·호별 실제 분양가 일치는 공고문에서 확인해야 합니다."
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000557",
+      "page": 1,
+      "quote": "공고번호                2026000557"
+    },
+    {
+      "field": "title",
+      "value": "제일풍경채 광주 포에듀",
+      "page": 1,
+      "quote": "단지명                 제일풍경채 광주 포에듀"
+    },
+    {
+      "field": "address",
+      "value": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
+      "page": 1,
+      "quote": "공급 소재지              경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)"
+    },
+    {
+      "field": "housing_type",
+      "value": "084.9904A",
+      "page": 1,
+      "quote": "주택형                 084.9904A"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "111.9429㎡",
+      "page": 1,
+      "quote": "공급면적                111.9429㎡"
+    },
+    {
+      "field": "price",
+      "value": "691,000,000원",
+      "page": 1,
+      "quote": "기본 공급대금: 691,000,000원"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-07",
+      "page": 1,
+      "quote": "계약체결일               2026-12-07"
+    },
+    {
+      "field": "move_in",
+      "value": "2029년 11월",
+      "page": 1,
+      "quote": "입주 예정 시기            2029년 11월"
+    },
+    {
+      "field": "developer",
+      "value": "주식회사 브랜드뉴탄벌",
+      "page": 1,
+      "quote": "사업주체                주식회사 브랜드뉴탄벌"
+    },
+    {
+      "field": "builder",
+      "value": "제일건설 주식회사",
+      "page": 1,
+      "quote": "시공사                 제일건설 주식회사"
+    },
+    {
+      "field": "unit",
+      "value": "101동 1201호",
+      "page": 1,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "deposit",
+      "value": "69,100,000원",
+      "page": 1,
+      "quote": "계약금 10%               계약체결일                       69,100,000원"
+    },
+    {
+      "field": "interim",
+      "value": "414,600,000원",
+      "page": 1,
+      "quote": "중도금 60%               별도 안내 일정                    414,600,000원"
+    },
+    {
+      "field": "balance",
+      "value": "207,300,000원",
+      "page": 1,
+      "quote": "잔금 30%                입주지정일                       207,300,000원"
+    }
+  ],
+  "rejected_evidence_count": 1,
+  "selected_housing_type": "084.9904A",
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

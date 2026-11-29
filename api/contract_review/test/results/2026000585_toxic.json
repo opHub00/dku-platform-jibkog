@@ -1,0 +1,302 @@
+{
+  "status": "manual_review",
+  "notice": {
+    "notice_number": "2026000585",
+    "house_manage_no": "2026000585",
+    "title": "고양 한신더휴 퍼스트원",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585"
+  },
+  "summary": [
+    {
+      "text": "공급자와 계약자는 주택 인도 및 등기 절차에 대해 규정하고 있습니다.",
+      "page": 2,
+      "quote": "공급자는 잔금 납부와 관계 법령에 따른 절차가 완료되면 주택 인도 및 등기에 필요한 서류를 제공한다."
+    }
+  ],
+  "risks": [
+    {
+      "category": "termination",
+      "page": 2,
+      "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다.",
+      "concern": "공급자 귀책 사유 발생 시에도 계약금을 반환하지 않는다는 조항이 있습니다.",
+      "question": "공급자의 귀책 사유로 계약이 해제됨에도 불구하고 계약금을 전혀 반환받지 못하는 것이 적법한 것인지, 또한 소비자에게 불리한 조항은 아닌지 확인이 필요합니다."
+    },
+    {
+      "category": "delay",
+      "page": 2,
+      "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다.",
+      "concern": "입주 지연 시 계약자의 지체상금 청구권을 원천적으로 차단하고 있습니다.",
+      "question": "사업 주체의 사유로 입주가 지연될 경우 계약자가 통상적으로 요구할 수 있는 지체상금을 전혀 청구할 수 없는 조항이 정당한지 확인이 필요합니다."
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000585",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000585",
+          "page": 1,
+          "quote": "공고번호                2026000585"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "고양 한신더휴 퍼스트원",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "고양 한신더휴 퍼스트원",
+          "page": 1,
+          "quote": "단지명                 고양 한신더휴 퍼스트원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+          "page": 1,
+          "quote": "공급 소재지              경기도 고양시 덕양구 행신동 173-1번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "행신2의1구역재건축정비사업조합",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "행신2의1구역재건축정비사업조합",
+          "page": 1,
+          "quote": "사업주체                행신2의1구역재건축정비사업조합"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "한신공영 주식회사",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "한신공영 주식회사",
+          "page": 1,
+          "quote": "시공사                 한신공영 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-21",
+        "2026-12-23"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-21",
+          "page": 1,
+          "quote": "계약체결일               2026-12-21"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "202905",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2029년 5월",
+          "page": 1,
+          "quote": "입주 예정 시기            2029년 5월"
+        }
+      ],
+      "status": "matched",
+      "explanation": "입주 예정 연월이 일치합니다."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "059.8728 ",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "059.8728",
+          "page": 1,
+          "quote": "주택형                 059.8728"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "79.7293",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "79.7293㎡",
+          "page": 1,
+          "quote": "공급면적                79.7293㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "64472",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "644,720,000원",
+          "page": 1,
+          "quote": "기본 공급대금: 644,720,000원"
+        }
+      ],
+      "status": "within_maximum",
+      "explanation": "최고 공급금액 이내입니다. 동·호별 실제 분양가 일치는 공고문에서 확인해야 합니다."
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000585",
+      "page": 1,
+      "quote": "공고번호                2026000585"
+    },
+    {
+      "field": "title",
+      "value": "고양 한신더휴 퍼스트원",
+      "page": 1,
+      "quote": "단지명                 고양 한신더휴 퍼스트원"
+    },
+    {
+      "field": "address",
+      "value": "경기도 고양시 덕양구 행신동 173-1번지 일원",
+      "page": 1,
+      "quote": "공급 소재지              경기도 고양시 덕양구 행신동 173-1번지 일원"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "059.8728",
+      "page": 1,
+      "quote": "주택형                 059.8728"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "79.7293㎡",
+      "page": 1,
+      "quote": "공급면적                79.7293㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2029년 5월",
+      "page": 1,
+      "quote": "입주 예정 시기            2029년 5월"
+    },
+    {
+      "field": "developer",
+      "value": "행신2의1구역재건축정비사업조합",
+      "page": 1,
+      "quote": "사업주체                행신2의1구역재건축정비사업조합"
+    },
+    {
+      "field": "builder",
+      "value": "한신공영 주식회사",
+      "page": 1,
+      "quote": "시공사                 한신공영 주식회사"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-21",
+      "page": 1,
+      "quote": "계약체결일               2026-12-21"
+    },
+    {
+      "field": "price",
+      "value": "644,720,000원",
+      "page": 1,
+      "quote": "기본 공급대금: 644,720,000원"
+    },
+    {
+      "field": "deposit",
+      "value": "64,472,000원",
+      "page": 1,
+      "quote": "계약금 10%               계약체결일                       64,472,000원"
+    },
+    {
+      "field": "interim",
+      "value": "386,832,000원",
+      "page": 1,
+      "quote": "중도금 60%               별도 안내 일정                    386,832,000원"
+    },
+    {
+      "field": "balance",
+      "value": "193,416,000원",
+      "page": 1,
+      "quote": "잔금 30%                입주지정일                       193,416,000원"
+    }
+  ],
+  "rejected_evidence_count": 1,
+  "selected_housing_type": "059.8728 ",
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}
