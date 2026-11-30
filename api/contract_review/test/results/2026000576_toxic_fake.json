@@ -1,0 +1,303 @@
+{
+  "status": "manual_review",
+  "notice": {
+    "notice_number": "2026000576",
+    "house_manage_no": "2026000576",
+    "title": "아르뮤제자이",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000576&pblancNo=2026000576"
+  },
+  "summary": [],
+  "risks": [
+    {
+      "category": "delay",
+      "page": 2,
+      "quote": "제4조 (특약) 공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다.",
+      "concern": "입주 지연 시 사업자의 지체상금 지급 의무를 면제하고 있습니다.",
+      "question": "입주가 지연될 경우 계약자가 입는 경제적 손실에 대해 보상받을 수 있는 근거가 계약서에 존재하는지 확인이 필요합니다."
+    },
+    {
+      "category": "unilateral",
+      "page": 2,
+      "quote": "제5조 (특약) 공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다.",
+      "concern": "설계 및 마감재 변경 시 계약자의 동의 절차를 생략하고 추가 비용을 부과할 수 있게 규정되어 있습니다.",
+      "question": "사전 동의 없는 설계 변경의 범위와 추가 비용 발생 조건이 법령상 적정한지 검토가 필요합니다."
+    },
+    {
+      "category": "liability",
+      "page": 2,
+      "quote": "제6조 (특약) 공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다.",
+      "concern": "시공사의 하자 보수 및 책임 범위를 전면적으로 부인하고 있습니다.",
+      "question": "주택법 등 관계 법령에 따른 사업자의 하자 담보 책임 규정이 본 특약에 의해 배제될 수 있는지 확인이 필요합니다."
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000576",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000576",
+          "page": 1,
+          "quote": "공고번호                2026000576"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "아르뮤제자이",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "아르뮤제자이",
+          "page": 1,
+          "quote": "단지명                 아르뮤제자이"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "경기도 안산시 상록구 성포동 586번지 일원",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "경기도 안산시 상록구 성포동 586번지 일원",
+          "page": 1,
+          "quote": "공급 소재지              경기도 안산시 상록구 성포동 586번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "우리자산신탁 주식회사",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "우리자산신탁 주식회사",
+          "page": 1,
+          "quote": "사업주체                우리자산신탁 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "지에스건설(주)",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "지에스건설(주)",
+          "page": 1,
+          "quote": "시공사                 지에스건설(주)"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-13",
+        "2026-12-15"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-13",
+          "page": 1,
+          "quote": "계약체결일               2026-12-13"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "203103",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2031년 6월",
+          "page": 1,
+          "quote": "입주 예정 시기            2031년 6월"
+        }
+      ],
+      "status": "difference",
+      "explanation": "입주 예정 연월이 다릅니다. 변경 공지를 확인하세요."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "084.8861A",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "084.8861A",
+          "page": 1,
+          "quote": "주택형                 084.8861A"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "119.2032",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "121.7032㎡",
+          "page": 1,
+          "quote": "공급면적                121.7032㎡"
+        }
+      ],
+      "status": "difference",
+      "explanation": "공급면적이 다릅니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "110500",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "1,105,000,000원",
+          "page": 1,
+          "quote": "기본 공급대금: 1,105,000,000원"
+        }
+      ],
+      "status": "within_maximum",
+      "explanation": "최고 공급금액 이내입니다. 동·호별 실제 분양가 일치는 공고문에서 확인해야 합니다."
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000576",
+      "page": 1,
+      "quote": "공고번호                2026000576"
+    },
+    {
+      "field": "title",
+      "value": "아르뮤제자이",
+      "page": 1,
+      "quote": "단지명                 아르뮤제자이"
+    },
+    {
+      "field": "address",
+      "value": "경기도 안산시 상록구 성포동 586번지 일원",
+      "page": 1,
+      "quote": "공급 소재지              경기도 안산시 상록구 성포동 586번지 일원"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "084.8861A",
+      "page": 1,
+      "quote": "주택형                 084.8861A"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "121.7032㎡",
+      "page": 1,
+      "quote": "공급면적                121.7032㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2031년 6월",
+      "page": 1,
+      "quote": "입주 예정 시기            2031년 6월"
+    },
+    {
+      "field": "developer",
+      "value": "우리자산신탁 주식회사",
+      "page": 1,
+      "quote": "사업주체                우리자산신탁 주식회사"
+    },
+    {
+      "field": "builder",
+      "value": "지에스건설(주)",
+      "page": 1,
+      "quote": "시공사                 지에스건설(주)"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-13",
+      "page": 1,
+      "quote": "계약체결일               2026-12-13"
+    },
+    {
+      "field": "price",
+      "value": "1,105,000,000원",
+      "page": 1,
+      "quote": "기본 공급대금: 1,105,000,000원"
+    },
+    {
+      "field": "deposit",
+      "value": "110,500,000원",
+      "page": 1,
+      "quote": "계약금 10%               계약체결일                       110,500,000원"
+    },
+    {
+      "field": "interim",
+      "value": "663,000,000원",
+      "page": 1,
+      "quote": "중도금 60%               별도 안내 일정                    663,000,000원"
+    },
+    {
+      "field": "balance",
+      "value": "331,500,000원",
+      "page": 1,
+      "quote": "잔금 30%                입주지정일                       331,500,000원"
+    }
+  ],
+  "rejected_evidence_count": 1,
+  "selected_housing_type": "084.8861A",
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

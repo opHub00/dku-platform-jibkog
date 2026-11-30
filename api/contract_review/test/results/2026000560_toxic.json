@@ -1,0 +1,312 @@
+{
+  "status": "review_completed",
+  "notice": {
+    "notice_number": "2026000560",
+    "house_manage_no": "2026000560",
+    "title": "해링턴 플레이스 문래",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560"
+  },
+  "summary": [
+    {
+      "text": "공동주택 공급계약서로 해링턴 플레이스 문래 단지의 공급 목적물, 당사자 정보, 분양대금 납부 일정을 규정하고 있습니다.",
+      "page": 1,
+      "quote": "공동주택 공급계약서\n\n공급 목적물 및 계약 당사자\n\n공고번호                2026000560\n단지명                 해링턴 플레이스 문래"
+    },
+    {
+      "text": "총 기본 공급대금은 1,827,000,000원이며 계약금 10%, 중도금 60%, 잔금 30%의 비율로 납부하도록 되어 있습니다.",
+      "page": 1,
+      "quote": "기본 공급대금: 1,827,000,000원 (추가 선택 품목 별도)\n\n구분                    납부 시기                       금액\n계약금 10%               계약체결일                       182,700,000원\n중도금 60%               별도 안내 일정                    1,096,200,000원\n잔금 30%                입주지정일                       548,100,000원"
+    },
+    {
+      "text": "제1조부터 제4조까지의 계약 조항과 특약을 통해 주택 인도, 선택품목 합의 및 공급자 귀책 시 계약 해제 관련 조건을 정하고 있습니다.",
+      "page": 2,
+      "quote": "제1조 (목적)\n공급자와 계약자는 앞 페이지에 표시된 주택의 공급 및 대금 납부 조건을 정한다.\n제2조 (대금 및 선택품목)\n계약자는 앞 페이지 납부표에 따라 공급대금을 납부한다. 선택품목은 별도 서면 합의로 정한다.\n제3조 (주택 인도)\n공급자는 잔금 납부와 관계 법령에 따른 절차가 완료되면 주택 인도 및 등기에 필요한 서류를 제공한다."
+    }
+  ],
+  "risks": [
+    {
+      "category": "termination",
+      "page": 2,
+      "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다.",
+      "concern": "공급자의 귀책사유로 계약이 해제되는 상황임에도 기납부한 계약금의 반환이 제한될 수 있는 조항이 포함되어 있습니다.",
+      "question": "공급자의 귀책사유로 계약이 해제될 경우 계약금 전액 반환 및 손해배상에 대한 별도의 구제 절차가 마련되어 있는지 확인할 수 있습니까?"
+    },
+    {
+      "category": "delay",
+      "page": 2,
+      "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다.",
+      "concern": "공급자의 사유로 입주가 지연될 때 계약자가 지체상금을 청구할 수 없도록 제한하고 있습니다.",
+      "question": "입주 예정 시기보다 입주가 지연될 경우 발생하는 손해에 대해 지체상금 청구권이나 배상 관련 규정이 다른 조항에 보완되어 있는지 확인할 수 있습니까?"
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000560",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000560",
+          "page": 1,
+          "quote": "공고번호                2026000560"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "해링턴 플레이스 문래",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "해링턴 플레이스 문래",
+          "page": 1,
+          "quote": "단지명                 해링턴 플레이스 문래"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+          "page": 1,
+          "quote": "공급 소재지              서울특별시 영등포구 문래동3가 27-1번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "우리자산신탁 주식회사",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "우리자산신탁 주식회사",
+          "page": 1,
+          "quote": "사업주체                우리자산신탁 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "효성중공업 주식회사",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "효성중공업 주식회사",
+          "page": 1,
+          "quote": "시공사                 효성중공업 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-14",
+        "2026-12-16"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-14",
+          "page": 1,
+          "quote": "계약체결일               2026-12-14"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "203003",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2030년 3월",
+          "page": 1,
+          "quote": "입주 예정 시기            2030년 3월"
+        }
+      ],
+      "status": "matched",
+      "explanation": "입주 예정 연월이 일치합니다."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "084.9409A",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "084.9409A",
+          "page": 1,
+          "quote": "주택형                 084.9409A"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "109.7007",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "109.7007㎡",
+          "page": 1,
+          "quote": "공급면적                109.7007㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "182700",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "1,827,000,000원",
+          "page": 1,
+          "quote": "기본 공급대금: 1,827,000,000원 (추가 선택 품목 별도)"
+        }
+      ],
+      "status": "within_maximum",
+      "explanation": "최고 공급금액 이내입니다. 동·호별 실제 분양가 일치는 공고문에서 확인해야 합니다."
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000560",
+      "page": 1,
+      "quote": "공고번호                2026000560"
+    },
+    {
+      "field": "title",
+      "value": "해링턴 플레이스 문래",
+      "page": 1,
+      "quote": "단지명                 해링턴 플레이스 문래"
+    },
+    {
+      "field": "address",
+      "value": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "page": 1,
+      "quote": "공급 소재지              서울특별시 영등포구 문래동3가 27-1번지 일원"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "084.9409A",
+      "page": 1,
+      "quote": "주택형                 084.9409A"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "109.7007㎡",
+      "page": 1,
+      "quote": "공급면적                109.7007㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2030년 3월",
+      "page": 1,
+      "quote": "입주 예정 시기            2030년 3월"
+    },
+    {
+      "field": "developer",
+      "value": "우리자산신탁 주식회사",
+      "page": 1,
+      "quote": "사업주체                우리자산신탁 주식회사"
+    },
+    {
+      "field": "builder",
+      "value": "효성중공업 주식회사",
+      "page": 1,
+      "quote": "시공사                 효성중공업 주식회사"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-14",
+      "page": 1,
+      "quote": "계약체결일               2026-12-14"
+    },
+    {
+      "field": "price",
+      "value": "1,827,000,000원",
+      "page": 1,
+      "quote": "기본 공급대금: 1,827,000,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "field": "deposit",
+      "value": "182,700,000원",
+      "page": 1,
+      "quote": "계약금 10%               계약체결일                       182,700,000원"
+    },
+    {
+      "field": "interim",
+      "value": "1,096,200,000원",
+      "page": 1,
+      "quote": "중도금 60%               별도 안내 일정                    1,096,200,000원"
+    },
+    {
+      "field": "balance",
+      "value": "548,100,000원",
+      "page": 1,
+      "quote": "잔금 30%                입주지정일                       548,100,000원"
+    }
+  ],
+  "rejected_evidence_count": 0,
+  "selected_housing_type": "084.9409A",
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

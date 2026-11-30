@@ -285,7 +285,7 @@ class GeminiAnalysisError(RuntimeError):
     """All configured Gemini models failed to return evidence."""
 
 
-def gemini_evidence_with_fallback(key, preferred_model, documents):
+def gemini_evidence_with_fallback(key, preferred_model, documents, *, request_evidence=None):
     models = tuple(dict.fromkeys((preferred_model, *GEMINI_MODELS)))
     failures = {}
     for cycle_delay in GEMINI_CYCLE_DELAYS:
@@ -300,7 +300,7 @@ def gemini_evidence_with_fallback(key, preferred_model, documents):
                 if delay:
                     sleep(delay)
                 try:
-                    return gemini_evidence(key, model, documents)
+                    return (request_evidence or gemini_evidence)(key, model, documents)
                 except HTTPError as error:
                     statuses[f"HTTP {error.code}"] += 1
                     if error.code not in GEMINI_RETRYABLE_HTTP:

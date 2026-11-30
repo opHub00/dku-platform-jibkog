@@ -1,0 +1,300 @@
+{
+  "status": "review_completed",
+  "notice": {
+    "notice_number": "2026000591",
+    "house_manage_no": "2026000591",
+    "title": "소사 휴먼빌",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591"
+  },
+  "summary": [
+    {
+      "text": "공급 목적물과 당사자 정보, 분양 대금 및 납부 일정이 1페이지에 명시되어 있으며, 계약금, 중도금, 잔금의 비율과 금액이 기재되어 있습니다.",
+      "page": 1,
+      "quote": "공급 목적물 및 계약 당사자"
+    },
+    {
+      "text": "계약의 목적, 대금 납부, 주택 인도, 계약 해제, 입주 일정 변경, 하자 및 분쟁에 관한 일반적인 조항들이 포함되어 있습니다.",
+      "page": 2,
+      "quote": "제1조 (목적) 공급자와 계약자는 앞 페이지에 표시된 주택의 공급 및 대금 납부 조건을 정한다."
+    }
+  ],
+  "risks": [
+    {
+      "category": "unilateral",
+      "page": 2,
+      "quote": "입주 일정 및 주요 계약 조건 변경은 사전에 안내하고 관련 법령과 당사자 합의에 따른다.",
+      "concern": "입주 일정이나 주요 계약 조건의 변경 시 사전에 안내하도록 되어 있으나, 변경 사유나 범위에 대한 구체적인 기준이 명시되어 있지 않아 일방적인 변경으로 느껴질 수 있습니다.",
+      "question": "입주 일정이나 주요 조건이 변경될 경우 구체적으로 어떤 절차를 거치며, 계약자가 동의하지 않을 때의 구제 절차는 어떻게 되나요?"
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000591",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000591",
+          "page": 1,
+          "quote": "공고번호                2026000591"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "소사 휴먼빌",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "소사 휴먼빌",
+          "page": 1,
+          "quote": "단지명                 소사 휴먼빌"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+          "page": 1,
+          "quote": "공급 소재지              경기도 부천시 소사구 소사본동 277-30번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "소사본동277의30번지일원가로주택정비사업조합",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "소사본동277의30번지일원가로주택정비사업조합",
+          "page": 1,
+          "quote": "사업주체                소사본동277의30번지일원가로주택정비사업조합"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "일신건영(주)",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "일신건영(주)",
+          "page": 1,
+          "quote": "시공사                 일신건영(주)"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-21",
+        "2026-12-23"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-21",
+          "page": 1,
+          "quote": "계약체결일               2026-12-21"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "202805",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2028년 5월",
+          "page": 1,
+          "quote": "입주 예정 시기            2028년 5월"
+        }
+      ],
+      "status": "matched",
+      "explanation": "입주 예정 연월이 일치합니다."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "059.9906A",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "059.9906A",
+          "page": 1,
+          "quote": "주택형                 059.9906A"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "80.3427",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "80.3427㎡",
+          "page": 1,
+          "quote": "공급면적                80.3427㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "55932",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "559,320,000원",
+          "page": 1,
+          "quote": "기본 공급대금: 559,320,000원 (추가 선택 품목 별도)"
+        }
+      ],
+      "status": "within_maximum",
+      "explanation": "최고 공급금액 이내입니다. 동·호별 실제 분양가 일치는 공고문에서 확인해야 합니다."
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000591",
+      "page": 1,
+      "quote": "공고번호                2026000591"
+    },
+    {
+      "field": "title",
+      "value": "소사 휴먼빌",
+      "page": 1,
+      "quote": "단지명                 소사 휴먼빌"
+    },
+    {
+      "field": "address",
+      "value": "경기도 부천시 소사구 소사본동 277-30번지 일원",
+      "page": 1,
+      "quote": "공급 소재지              경기도 부천시 소사구 소사본동 277-30번지 일원"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "059.9906A",
+      "page": 1,
+      "quote": "주택형                 059.9906A"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "80.3427㎡",
+      "page": 1,
+      "quote": "공급면적                80.3427㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2028년 5월",
+      "page": 1,
+      "quote": "입주 예정 시기            2028년 5월"
+    },
+    {
+      "field": "developer",
+      "value": "소사본동277의30번지일원가로주택정비사업조합",
+      "page": 1,
+      "quote": "사업주체                소사본동277의30번지일원가로주택정비사업조합"
+    },
+    {
+      "field": "builder",
+      "value": "일신건영(주)",
+      "page": 1,
+      "quote": "시공사                 일신건영(주)"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-21",
+      "page": 1,
+      "quote": "계약체결일               2026-12-21"
+    },
+    {
+      "field": "price",
+      "value": "559,320,000원",
+      "page": 1,
+      "quote": "기본 공급대금: 559,320,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "field": "deposit",
+      "value": "55,932,000원",
+      "page": 1,
+      "quote": "계약금 10%               계약체결일                       55,932,000원"
+    },
+    {
+      "field": "interim",
+      "value": "335,592,000원",
+      "page": 1,
+      "quote": "중도금 60%               별도 안내 일정                    335,592,000원"
+    },
+    {
+      "field": "balance",
+      "value": "167,796,000원",
+      "page": 1,
+      "quote": "잔금 30%                입주지정일                       167,796,000원"
+    }
+  ],
+  "rejected_evidence_count": 0,
+  "selected_housing_type": "059.9906A",
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}
