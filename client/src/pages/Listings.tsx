@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ChevronRight, Layers, Map as MapIcon, MapPin, MoreHorizontal, Search, SlidersHorizontal } from "lucide-react";
+import { ChevronRight, Layers, Map as MapIcon, MapPin, MoreHorizontal, Search, SlidersHorizontal, X } from "lucide-react";
 import { toast } from "sonner";
 import type { Listing, ListingType } from "@/types";
 import { ListingCard } from "@/components/common/ListingCard";
@@ -22,6 +22,44 @@ import { interestHeadline } from "@/features/profile/lib/profileText";
 type ViewMode = "map" | "list";
 
 type MapMode = "pins" | "regions";
+
+type RangeOption = { id: string; label: string; min?: number; max?: number };
+
+/** 가격대(거래가 = 분양가+프리미엄) 필터. 단위: 원 */
+const PRICE_RANGES: RangeOption[] = [
+  { id: "all", label: "전체" },
+  { id: "u10", label: "~10억", max: 1_000_000_000 },
+  { id: "10to20", label: "10~20억", min: 1_000_000_000, max: 2_000_000_000 },
+  { id: "20to30", label: "20~30억", min: 2_000_000_000, max: 3_000_000_000 },
+  { id: "30plus", label: "30억~", min: 3_000_000_000 },
+];
+
+/** 공급면적 필터. 단위: ㎡ */
+const AREA_RANGES: RangeOption[] = [
+  { id: "all", label: "전체" },
+  { id: "u60", label: "~60㎡", max: 60 },
+  { id: "60to85", label: "60~85㎡", min: 60, max: 85 },
+  { id: "85to102", label: "85~102㎡", min: 85, max: 102 },
+  { id: "102plus", label: "102㎡~", min: 102 },
+];
+
+type SortId = "latest" | "priceAsc" | "priceDesc";
+
+const SORT_OPTIONS: { id: SortId; label: string }[] = [
+  { id: "latest", label: "최신순" },
+  { id: "priceAsc", label: "낮은 가격순" },
+  { id: "priceDesc", label: "높은 가격순" },
+];
+
+function listingPrice(listing: Listing): number | null {
+  return listing.presale ? listing.presale.salePrice + listing.presale.premium : null;
+}
+
+function inRange(value: number, range: RangeOption): boolean {
+  if (range.min !== undefined && value < range.min) return false;
+  if (range.max !== undefined && value >= range.max) return false;
+  return true;
+}
 
 /** 좌표가 없는 매물용 기존 고정 위치 */
 const FALLBACK_PIN_POSITIONS = [
@@ -167,6 +205,10 @@ export function ListingsView({ onOpenListing }: { onOpenListing: (listing: Listi
   const notices = useNotices();
   // 접수 중·예정·최근 마감 공고만(지난 공고는 단지 검색·상세로 본다)
   const noticeListings = useMemo(() => (notices ?? []).filter((notice) => isCurrentNotice(notice)).map((notice) => noticeToListing(notice)), [notices]);
+  const [showFilterSheet, setShowFilterSheet] = useState(false);
+  const [priceRangeId, setPriceRangeId] = useState("all");
+  const [areaRangeId, setAreaRangeId] = useState("all");
+  const [sortId, setSortId] = useState<SortId>("latest");
 
   useEffect(() => {
     let active = true;
@@ -196,15 +238,44 @@ export function ListingsView({ onOpenListing }: { onOpenListing: (listing: Listi
     () => [...tradeListings, ...noticeListings],
     [tradeListings, noticeListings],
   );
+  const priceRange = PRICE_RANGES.find((range) => range.id === priceRangeId) ?? PRICE_RANGES[0];
+  const areaRange = AREA_RANGES.find((range) => range.id === areaRangeId) ?? AREA_RANGES[0];
   const filteredListings = useMemo(
     () =>
-      allListings.filter(
-        (item) =>
-          (filter === "all" || item.type === filter) &&
-          matchesRegion(item.district, regionFilter),
-      ),
-    [filter, regionFilter, allListings],
+      allListings.filter((item) => {
+        if (filter !== "all" && item.type !== filter) return false;
+        if (!matchesRegion(item.district, regionFilter)) return false;
+        if (priceRangeId !== "all") {
+          const price = listingPrice(item);
+          if (price === null || !inRange(price, priceRange)) return false;
+        }
+        if (areaRangeId !== "all") {
+          const area = item.presale?.area;
+          if (area === undefined || !inRange(area, areaRange)) return false;
+        }
+        return true;
+      }),
+    [filter, regionFilter, allListings, priceRangeId, priceRange, areaRangeId, areaRange],
   );
+  const sortedListings = useMemo(() => {
+    if (sortId === "latest") return filteredListings;
+    const sorted = [...filteredListings];
+    sorted.sort((a, b) => {
+      const priceA = listingPrice(a);
+      const priceB = listingPrice(b);
+      if (priceA === null && priceB === null) return 0;
+      if (priceA === null) return 1;
+      if (priceB === null) return -1;
+      return sortId === "priceAsc" ? priceA - priceB : priceB - priceA;
+    });
+    return sorted;
+  }, [filteredListings, sortId]);
+  const filtersActive = priceRangeId !== "all" || areaRangeId !== "all" || sortId !== "latest";
+  const resetFilters = () => {
+    setPriceRangeId("all");
+    setAreaRangeId("all");
+    setSortId("latest");
+  };
   const totalRegionCount = regions.reduce((sum, region) => sum + region.listingCount, 0);
 
   // ---------- 카카오 지도 핀 ----------
@@ -216,12 +287,20 @@ export function ListingsView({ onOpenListing }: { onOpenListing: (listing: Listi
     const complex = complexById.get(marker.complexId);
     return complex ? districtKey(complex.sido, complex.sigungu) : null;
   }, [complexById, noticeById]);
+  const markerPriceInRange = useCallback((listingId: number) => {
+    const listing = tradeById.get(listingId);
+    const price = listing ? listingPrice(listing) : null;
+    return price !== null && inRange(price, priceRange);
+  }, [tradeById, priceRange]);
   const markerFilter = useCallback(
     (marker: MapMarker) =>
       (filter === "all" || (filter === "trade" ? marker.kind === "listing" : marker.kind === "notice")) &&
       (marker.kind === "listing" || isCurrentStatus(marker.status, marker.applicationsCloseOn)) &&
-      matchesRegion(districtOf(marker), regionFilter),
-    [filter, regionFilter, districtOf],
+      matchesRegion(districtOf(marker), regionFilter) &&
+      // 필터 시트(가격대·면적)도 핀에 적용한다. 목록과 같은 규칙: 가격 = 분양가 + 프리미엄, 면적 = 공급면적, 공고는 가격·면적이 없어 빠진다
+      (priceRangeId === "all" || (marker.kind === "listing" && markerPriceInRange(marker.listingId))) &&
+      (areaRangeId === "all" || (marker.kind === "listing" && inRange(marker.areaM2, areaRange))),
+    [filter, regionFilter, districtOf, priceRangeId, areaRangeId, areaRange, markerPriceInRange],
   );
   const pinPrice = useCallback((marker: Extract<MapMarker, { kind: "listing" }>) => tradeById.get(marker.listingId)?.price.split(" ")[0] ?? null, [tradeById]);
   async function openMarker(marker: MapMarker) {
@@ -238,13 +317,12 @@ export function ListingsView({ onOpenListing }: { onOpenListing: (listing: Listi
     if (presale && complex) onOpenListing(toListing(presale, complex));
     else toast("매물 정보를 찾을 수 없어요");
   }
-  /** 지도 아래 목록: 카카오 지도면 지금 화면 안의 핀, 그림 지도면 기존처럼 필터 결과 */
-  const bottomListings = visibleMarkers === null
-    ? filteredListings
-    : visibleMarkers.flatMap((marker) => {
-        const listing = marker.kind === "listing" ? tradeById.get(marker.listingId) : noticeById.get(marker.noticeId);
-        return listing ? [listing] : [];
-      });
+  /** 지도 아래 가로 카드: 정렬(필터 시트) 순서대로, 카카오 지도면 지금 화면 안에 보이는 것만, 그림 지도면 필터 결과 전체 */
+  const bottomListings = useMemo(() => {
+    if (visibleMarkers === null) return sortedListings;
+    const keys = new Set(visibleMarkers.map((marker) => (marker.kind === "listing" ? `trade-${marker.listingId}` : `notice-${Number(marker.noticeId)}`)));
+    return sortedListings.filter((listing) => keys.has(`${listing.type}-${listing.id}`));
+  }, [visibleMarkers, sortedListings]);
 
   function selectRegion(key: string | null) {
     setRegionFilter(key);
@@ -259,15 +337,40 @@ export function ListingsView({ onOpenListing }: { onOpenListing: (listing: Listi
 
   return (
     <div className="screen-content">
-      <header className="page-header"><div><p className="eyebrow">내 관심지역</p><h1>{interestHeadline(profile.interestRegions)}</h1></div><button className="icon-button"><SlidersHorizontal size={19} /></button></header>
+      <header className="page-header"><div><p className="eyebrow">내 관심지역</p><h1>{interestHeadline(profile.interestRegions)}</h1></div></header>
       <main className="listing-main">
-        <div className="search-bar"><Search size={16} /><span>지역, 단지명으로 찾아보세요</span><button><SlidersHorizontal size={16} /></button></div>
+        <div className="search-bar"><Search size={16} /><span>지역, 단지명으로 찾아보세요</span><button className={filtersActive ? "is-active" : ""} onClick={() => setShowFilterSheet(true)}><SlidersHorizontal size={16} /></button></div>
         <div className="filter-row">{filterOptions.map((option) => <button key={option.id} className={`filter-chip ${filter === option.id ? "active" : ""}`} onClick={() => setFilter(option.id)}>{option.label}<span>{option.id === "all" ? allListings.length : allListings.filter((item) => item.type === option.id).length}</span></button>)}</div>
         <div className="filter-row ps-region-row"><button className={`filter-chip ${regionFilter === null ? "active" : ""}`} onClick={() => selectRegion(null)}>전체 지역<span>{totalRegionCount}건</span></button>{regions.map((region) => <button key={region.key} className={`filter-chip ${regionFilter === region.key ? "active" : ""}`} onClick={() => selectRegion(regionFilter === region.key ? null : region.key)}>{region.key}<span>{region.listingCount}건 · 평균 {formatWonShort(region.averagePremium)}</span></button>)}</div>
         <div className="listing-toolbar"><span><strong>{filteredListings.length}개</strong>의 매물이 있어요</span><div className="view-toggle"><button className={viewMode === "map" ? "active" : ""} onClick={() => setViewMode("map")}><MapIcon size={15} />지도</button><button className={viewMode === "list" ? "active" : ""} onClick={() => setViewMode("list")}><MoreHorizontal size={15} />목록</button></div></div>
-        {viewMode === "map" ? <KakaoMap mode={mapMode} onModeChange={setMapMode} filter={markerFilter} districtOf={districtOf} pinPrice={pinPrice} onOpenMarker={(marker) => void openMarker(marker)} onVisibleChange={setVisibleMarkers} focus={mapFocus} fallback={<MapCanvas filteredListings={filteredListings} onOpenListing={onOpenListing} mode={mapMode} onModeChange={setMapMode} regions={regions} onSelectRegion={selectRegion} regionFilter={regionFilter} />} /> : <div className="listing-stack">{filteredListings.map((listing) => <ListingCard key={listing.id} listing={listing} onOpen={() => onOpenListing(listing)} onToggleLike={() => toast("관심 매물에 저장했어요")} />)}</div>}
-        {viewMode === "map" && <div className="map-bottom-list"><div className="map-bottom-heading"><span>지도에서 보고 있는 매물</span><button onClick={() => setViewMode("list")}>목록으로 <ChevronRight size={14} /></button></div>{bottomListings.slice(0, 2).map((listing) => <ListingCard key={`${listing.type}-${listing.id}`} listing={listing} onOpen={() => onOpenListing(listing)} onToggleLike={() => toast("관심 매물에 저장했어요")} compact />)}</div>}
+        {viewMode === "map" ? <KakaoMap mode={mapMode} onModeChange={setMapMode} filter={markerFilter} districtOf={districtOf} pinPrice={pinPrice} onOpenMarker={(marker) => void openMarker(marker)} onVisibleChange={setVisibleMarkers} focus={mapFocus} fallback={<MapCanvas filteredListings={sortedListings} onOpenListing={onOpenListing} mode={mapMode} onModeChange={setMapMode} regions={regions} onSelectRegion={selectRegion} regionFilter={regionFilter} />} /> : <div className="listing-stack">{sortedListings.map((listing) => <ListingCard key={listing.id} listing={listing} onOpen={() => onOpenListing(listing)} onToggleLike={() => toast("관심 매물에 저장했어요")} />)}</div>}
+        {viewMode === "map" && <div className="map-bottom-list"><div className="map-bottom-heading"><span>지도에서 보고 있는 매물</span><button onClick={() => setViewMode("list")}>목록으로 <ChevronRight size={14} /></button></div><div className="horizontal-cards">{bottomListings.map((listing) => <ListingCard key={`${listing.type}-${listing.id}`} listing={listing} onOpen={() => onOpenListing(listing)} onToggleLike={() => toast("관심 매물에 저장했어요")} compact />)}</div></div>}
       </main>
+      {showFilterSheet && (
+        <div className="sheet-backdrop" onClick={() => setShowFilterSheet(false)}>
+          <div className="bottom-sheet filter-sheet" onClick={(event) => event.stopPropagation()}>
+            <div className="sheet-handle" />
+            <div className="sheet-heading">
+              <div><span className="eyebrow">매물 필터</span><h2>원하는 조건을 선택하세요.</h2></div>
+              <button onClick={() => setShowFilterSheet(false)}><X size={18} /></button>
+            </div>
+            <div className="roi-field">
+              <span>가격대</span>
+              <div className="filter-row">{PRICE_RANGES.map((range) => <button key={range.id} className={`filter-chip ${priceRangeId === range.id ? "active" : ""}`} onClick={() => setPriceRangeId(range.id)}>{range.label}</button>)}</div>
+            </div>
+            <div className="roi-field">
+              <span>면적</span>
+              <div className="filter-row">{AREA_RANGES.map((range) => <button key={range.id} className={`filter-chip ${areaRangeId === range.id ? "active" : ""}`} onClick={() => setAreaRangeId(range.id)}>{range.label}</button>)}</div>
+            </div>
+            <div className="roi-field">
+              <span>정렬</span>
+              <div className="filter-row">{SORT_OPTIONS.map((option) => <button key={option.id} className={`filter-chip ${sortId === option.id ? "active" : ""}`} onClick={() => setSortId(option.id)}>{option.label}</button>)}</div>
+            </div>
+            <button className="upload-button" onClick={() => setShowFilterSheet(false)}>적용하기</button>
+            {filtersActive && <button className="text-action" style={{ justifyContent: "center", width: "100%", marginTop: 12 }} onClick={resetFilters}>필터 초기화</button>}
+          </div>
+        </div>
+      )}
     </div>
   );
 }
