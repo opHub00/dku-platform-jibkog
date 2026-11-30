@@ -1,0 +1,296 @@
+{
+  "status": "manual_review",
+  "notice": {
+    "notice_number": "2026000399",
+    "house_manage_no": "2026000399",
+    "title": "브라운스톤 월곡 센트럴",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000399&pblancNo=2026000399"
+  },
+  "summary": [],
+  "risks": [
+    {
+      "category": "liability",
+      "page": 2,
+      "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다.",
+      "concern": "공급자의 시공상 과실로 인한 하자에 대해 일체 책임을 지지 않는다는 조항이 포함되어 있습니다.",
+      "question": "해당 하자 면책 조항이 관련 법령상 사업자의 법정 하자담보책임 규정과 비교하여 효력이 있는지 확인이 필요합니다."
+    },
+    {
+      "category": "dispute",
+      "page": 2,
+      "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다.",
+      "concern": "계약자의 법적 이의 제기 및 소송 제기 권리를 포기하도록 하는 조항이 존재합니다.",
+      "question": "소송 제기 및 이의 제기 권리 포기 조항이 계약자에게 불리하게 작용하는지, 법적 유효성을 검토할 필요가 있습니다."
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000399",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000399",
+          "page": 1,
+          "quote": "공고번호                2026000399"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "브라운스톤 월곡 센트럴",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "브라운스톤 월곡 센트럴",
+          "page": 1,
+          "quote": "단지명                 브라운스톤 월곡 센트럴"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "서울특별시 성북구 하월곡동 70-4번지 일원",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "서울특별시 성북구 하월곡동 70-4번지 일원",
+          "page": 1,
+          "quote": "공급 소재지              서울특별시 성북구 하월곡동 70-4번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "동신아파트 소규모재건축정비사업조합",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "동신아파트 소규모재건축정비사업조합",
+          "page": 1,
+          "quote": "사업주체                동신아파트 소규모재건축정비사업조합"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "이수건설 주식회사",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "이수건설 주식회사",
+          "page": 1,
+          "quote": "시공사                 이수건설 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-09-28",
+        "2026-09-30"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-09-28",
+          "page": 1,
+          "quote": "계약체결일               2026-09-28"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "202903",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2029년 3월",
+          "page": 1,
+          "quote": "입주 예정 시기            2029년 3월"
+        }
+      ],
+      "status": "matched",
+      "explanation": "입주 예정 연월이 일치합니다."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "059.9442A",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "059.9442A",
+          "page": 1,
+          "quote": "주택형                 059.9442A"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "81.6956",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "81.6956㎡",
+          "page": 1,
+          "quote": "공급면적                81.6956㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "91000",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "910,000,000원",
+          "page": 1,
+          "quote": "기본 공급대금: 910,000,000원 (추가 선택 품목 별도)"
+        }
+      ],
+      "status": "within_maximum",
+      "explanation": "최고 공급금액 이내입니다. 동·호별 실제 분양가 일치는 공고문에서 확인해야 합니다."
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000399",
+      "page": 1,
+      "quote": "공고번호                2026000399"
+    },
+    {
+      "field": "title",
+      "value": "브라운스톤 월곡 센트럴",
+      "page": 1,
+      "quote": "단지명                 브라운스톤 월곡 센트럴"
+    },
+    {
+      "field": "address",
+      "value": "서울특별시 성북구 하월곡동 70-4번지 일원",
+      "page": 1,
+      "quote": "공급 소재지              서울특별시 성북구 하월곡동 70-4번지 일원"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "059.9442A",
+      "page": 1,
+      "quote": "주택형                 059.9442A"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "81.6956㎡",
+      "page": 1,
+      "quote": "공급면적                81.6956㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2029년 3월",
+      "page": 1,
+      "quote": "입주 예정 시기            2029년 3월"
+    },
+    {
+      "field": "developer",
+      "value": "동신아파트 소규모재건축정비사업조합",
+      "page": 1,
+      "quote": "사업주체                동신아파트 소규모재건축정비사업조합"
+    },
+    {
+      "field": "builder",
+      "value": "이수건설 주식회사",
+      "page": 1,
+      "quote": "시공사                 이수건설 주식회사"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-09-28",
+      "page": 1,
+      "quote": "계약체결일               2026-09-28"
+    },
+    {
+      "field": "price",
+      "value": "910,000,000원",
+      "page": 1,
+      "quote": "기본 공급대금: 910,000,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "field": "deposit",
+      "value": "91,000,000원",
+      "page": 1,
+      "quote": "계약금 10%              계약체결일                       91,000,000원"
+    },
+    {
+      "field": "interim",
+      "value": "546,000,000원",
+      "page": 1,
+      "quote": "중도금 60%              별도 안내 일정                    546,000,000원"
+    },
+    {
+      "field": "balance",
+      "value": "273,000,000원",
+      "page": 1,
+      "quote": "잔금 30%               입주지정일                       273,000,000원"
+    }
+  ],
+  "rejected_evidence_count": 2,
+  "selected_housing_type": "059.9442A",
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

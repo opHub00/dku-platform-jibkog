@@ -1,0 +1,407 @@
+{
+  "status": "review_completed",
+  "notice": {
+    "notice_number": "2026000612",
+    "house_manage_no": "2026000612",
+    "title": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612"
+  },
+  "summary": [
+    {
+      "text": "본 계약은 경기도 용인시 처인구 원삼면에 위치한 용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록) 아파트 공급을 위한 계약이다.",
+      "page": 1,
+      "start_line": 5,
+      "end_line": 6,
+      "quote": "단지명                 용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)\n공급 소재지              경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL"
+    },
+    {
+      "text": "공급되는 주택형은 059.9390A이며 공급면적은 80.8197㎡이고 입주 예정 시기는 2029년 5월이다.",
+      "page": 1,
+      "start_line": 8,
+      "end_line": 11,
+      "quote": "주택형                 059.9390A\n모델번호                01\n공급면적                80.8197㎡\n입주 예정 시기            2029년 5월"
+    },
+    {
+      "text": "사업주체는 (주)디케이이엔씨이며 시공사는 (주)동일토건이다.",
+      "page": 1,
+      "start_line": 12,
+      "end_line": 13,
+      "quote": "사업주체                (주)디케이이엔씨\n시공사                 (주)동일토건"
+    },
+    {
+      "text": "기본 공급대금은 443,000,000원이며 계약금 10퍼센트, 중도금 60퍼센트, 잔금 30퍼센트의 비율로 납부한다.",
+      "page": 1,
+      "start_line": 15,
+      "end_line": 19,
+      "quote": "기본 공급대금: 443,000,000원 (추가 선택 품목 별도)\n구분                    납부 시기                       금액\n계약금 10%               계약체결일                       44,300,000원\n중도금 60%               별도 안내 일정                    265,800,000원\n잔금 30%                입주지정일                       132,900,000원"
+    },
+    {
+      "text": "계약 조건에 따라 계약자는 대금을 납부하고 공급자는 잔금 납부 완료 후 주택 인도 및 등기 서류를 제공한다.",
+      "page": 2,
+      "start_line": 4,
+      "end_line": 8,
+      "quote": "공급자와 계약자는 앞 페이지에 표시된 주택의 공급 및 대금 납부 조건을 정한다.\n제2조 (대금 및 선택품목)\n계약자는 앞 페이지 납부표에 따라 공급대금을 납부한다. 선택품목은 별도 서면 합의로 정한다.\n제3조 (주택 인도)\n공급자는 잔금 납부와 관계 법령에 따른 절차가 완료되면 주택 인도 및 등기에 필요한 서류를 제공한다."
+    }
+  ],
+  "risks": [],
+  "cautions": [
+    {
+      "category": "other",
+      "page": 1,
+      "start_line": 18,
+      "end_line": 18,
+      "concern": "중도금 납부 일정이 별도 안내 일정으로 명시되어 있어 향후 구체적인 일정 확인이 필요하다.",
+      "question": "중도금 납부 세부 일정과 안내 방법은 언제 어떻게 통보되는가?",
+      "quote": "중도금 60%               별도 안내 일정                    265,800,000원"
+    },
+    {
+      "category": "unilateral",
+      "page": 1,
+      "start_line": 15,
+      "end_line": 15,
+      "concern": "추가 선택 품목 비용이 기본 공급대금에 포함되지 않고 별도로 정해진다.",
+      "question": "추가 선택 품목의 종류와 비용 범위는 어떻게 산정되며 언제 확정되는가?",
+      "quote": "기본 공급대금: 443,000,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "category": "other",
+      "page": 2,
+      "start_line": 9,
+      "end_line": 10,
+      "concern": "계약 해제 시 정산 및 환급 방법에 대해 관련 법령과 약정한 방법에 따른다고 되어 있으나 구체적인 공제 내역이 명시되어 있지 않다.",
+      "question": "계약 해제 시 위약금 공제 기준과 환급금 반환 시기는 구체적으로 어떻게 되는가?",
+      "quote": "제4조 (해제 및 환급)\n해제 시 각 당사자의 귀책 사유 및 관련 법령에 따라 정산하며, 환급금은 약정한 방법으로 반환한다."
+    },
+    {
+      "category": "delay",
+      "page": 2,
+      "start_line": 11,
+      "end_line": 12,
+      "concern": "입주 일정 변경에 대한 조항이 있어 입주 시기가 변동될 가능성이 있다.",
+      "question": "입주 예정 시기가 변경될 경우 사업주체가 계약자에게 통지하는 절차와 지연 보상 기준은 어떻게 되는가?",
+      "quote": "제5조 (입주 및 변경)\n입주 일정 및 주요 계약 조건 변경은 사전에 안내하고 관련 법령과 당사자 합의에 따른다."
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000612",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000612",
+          "page": 1,
+          "start_line": 4,
+          "end_line": 4,
+          "quote": "공고번호                2026000612"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+          "page": 1,
+          "start_line": 5,
+          "end_line": 5,
+          "quote": "단지명                 용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+          "page": 1,
+          "start_line": 6,
+          "end_line": 6,
+          "quote": "공급 소재지              경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "(주)디케이이엔씨",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "(주)디케이이엔씨",
+          "page": 1,
+          "start_line": 12,
+          "end_line": 12,
+          "quote": "사업주체                (주)디케이이엔씨"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "(주)동일토건",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "(주)동일토건",
+          "page": 1,
+          "start_line": 13,
+          "end_line": 13,
+          "quote": "시공사                 (주)동일토건"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-28",
+        "2026-12-30"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-28",
+          "page": 1,
+          "start_line": 14,
+          "end_line": 14,
+          "quote": "계약체결일               2026-12-28"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "202905",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2029년 5월",
+          "page": 1,
+          "start_line": 11,
+          "end_line": 11,
+          "quote": "입주 예정 시기            2029년 5월"
+        }
+      ],
+      "status": "matched",
+      "explanation": "입주 예정 연월이 일치합니다."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "059.9390A",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "059.9390A",
+          "page": 1,
+          "start_line": 8,
+          "end_line": 8,
+          "quote": "주택형                 059.9390A"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "start_line": 9,
+          "end_line": 9,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "80.8197",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "80.8197㎡",
+          "page": 1,
+          "start_line": 10,
+          "end_line": 10,
+          "quote": "공급면적                80.8197㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "44300",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "443,000,000원",
+          "page": 1,
+          "start_line": 15,
+          "end_line": 15,
+          "quote": "기본 공급대금: 443,000,000원 (추가 선택 품목 별도)"
+        }
+      ],
+      "status": "within_maximum",
+      "explanation": "최고 공급금액 이내입니다. 동·호별 실제 분양가 일치는 공고문에서 확인해야 합니다."
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000612",
+      "page": 1,
+      "start_line": 4,
+      "end_line": 4,
+      "quote": "공고번호                2026000612"
+    },
+    {
+      "field": "title",
+      "value": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
+      "page": 1,
+      "start_line": 5,
+      "end_line": 5,
+      "quote": "단지명                 용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)"
+    },
+    {
+      "field": "address",
+      "value": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
+      "page": 1,
+      "start_line": 6,
+      "end_line": 6,
+      "quote": "공급 소재지              경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "start_line": 7,
+      "end_line": 7,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "059.9390A",
+      "page": 1,
+      "start_line": 8,
+      "end_line": 8,
+      "quote": "주택형                 059.9390A"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "start_line": 9,
+      "end_line": 9,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "80.8197㎡",
+      "page": 1,
+      "start_line": 10,
+      "end_line": 10,
+      "quote": "공급면적                80.8197㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2029년 5월",
+      "page": 1,
+      "start_line": 11,
+      "end_line": 11,
+      "quote": "입주 예정 시기            2029년 5월"
+    },
+    {
+      "field": "developer",
+      "value": "(주)디케이이엔씨",
+      "page": 1,
+      "start_line": 12,
+      "end_line": 12,
+      "quote": "사업주체                (주)디케이이엔씨"
+    },
+    {
+      "field": "builder",
+      "value": "(주)동일토건",
+      "page": 1,
+      "start_line": 13,
+      "end_line": 13,
+      "quote": "시공사                 (주)동일토건"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-28",
+      "page": 1,
+      "start_line": 14,
+      "end_line": 14,
+      "quote": "계약체결일               2026-12-28"
+    },
+    {
+      "field": "price",
+      "value": "443,000,000원",
+      "page": 1,
+      "start_line": 15,
+      "end_line": 15,
+      "quote": "기본 공급대금: 443,000,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "field": "deposit",
+      "value": "44,300,000원",
+      "page": 1,
+      "start_line": 17,
+      "end_line": 17,
+      "quote": "계약금 10%               계약체결일                       44,300,000원"
+    },
+    {
+      "field": "interim",
+      "value": "265,800,000원",
+      "page": 1,
+      "start_line": 18,
+      "end_line": 18,
+      "quote": "중도금 60%               별도 안내 일정                    265,800,000원"
+    },
+    {
+      "field": "balance",
+      "value": "132,900,000원",
+      "page": 1,
+      "start_line": 19,
+      "end_line": 19,
+      "quote": "잔금 30%                입주지정일                       132,900,000원"
+    }
+  ],
+  "rejected_evidence_count": 0,
+  "selected_housing_type": "059.9390A",
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

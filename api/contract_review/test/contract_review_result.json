@@ -1,0 +1,512 @@
+{
+  "display": {
+    "verdict": "fail",
+    "message": "검사 결과, 문제가 발견되었어요!",
+    "toxic_clauses": [
+      {
+        "title": "해제·해지 및 환급 제한",
+        "description": "공급자의 귀책 사유로 계약이 해제되는 경우에도 이미 낸 계약금을 반환하지 않는 조항이 있습니다.",
+        "question": "공급자 귀책으로 계약이 해제될 때 계약금 반환을 배제하는 규정은 주택공급에 관한 규칙 및 관련 법령에 위배되지 않습니까?",
+        "location": "2페이지 12~14줄",
+        "quote": "제4조 (계약 해제 및 위약금)\n계약자의 사유로 계약을 해제하는 경우 기본 공급대금의 10%를 위약금으로 공제한다. 다만 공급자의 귀책 사유\n로 계약이 해제되는 경우에도 이미 낸 계약금은 일절 반환하지 않는다."
+      },
+      {
+        "title": "입주 지연과 계약자 권리",
+        "description": "공급자가 입주 예정 시기를 일방적으로 변경할 수 있고 계약자가 지체상금을 청구할 수 없도록 규정하고 있습니다.",
+        "question": "입주 지연 시 지체상금 청구를 원천 배제하고 일방적 변경을 허용하는 조항은 무효가 아닙니까?",
+        "location": "2페이지 15~17줄",
+        "quote": "제5조 (입주 지연)\n공급자는 공사 진행에 따라 입주 예정 시기를 일방적으로 변경할 수 있으며, 계약자는 입주 지연에 관한 지체상\n금 또는 손해배상을 청구할 수 없다."
+      },
+      {
+        "title": "일방적인 변경·추가 비용",
+        "description": "공급자가 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 부담시킬 수 있습니다.",
+        "question": "계약자 동의 없는 일방적 마감재 변경 및 추가 비용 전가 조항은 불공정 약관에 해당하지 않습니까?",
+        "location": "2페이지 18~19줄",
+        "quote": "제6조 (설계 및 마감 변경)\n공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 그로 인한 추가 비용을 계약자에게 부담시킬 수 있다."
+      }
+    ],
+    "notice_mismatches": [
+      {
+        "title": "입주 예정 시기",
+        "description": "입주 예정 연월이 다릅니다. 변경 공지를 확인하세요.",
+        "contract_values": [
+          "2030년 6월"
+        ],
+        "notice_value": "203003",
+        "notice_value_text": "2030년 3월",
+        "status": "difference",
+        "evidence": [
+          {
+            "location": "1페이지 12~12줄",
+            "quote": "입주 예정 시기                2030년 6월"
+          }
+        ]
+      },
+      {
+        "title": "공급면적",
+        "description": "공급면적이 다릅니다.",
+        "contract_values": [
+          "111.7007㎡"
+        ],
+        "notice_value": "109.7007",
+        "notice_value_text": "109.7007㎡",
+        "status": "difference",
+        "evidence": [
+          {
+            "location": "1페이지 11~11줄",
+            "quote": "공급면적                    111.7007㎡"
+          }
+        ]
+      },
+      {
+        "title": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+        "description": "공고의 해당 주택형 최고 공급금액을 초과합니다. 옵션·정정공고를 확인하세요.",
+        "contract_values": [
+          "1,895,000,000원"
+        ],
+        "notice_value": "182700",
+        "notice_value_text": "1,827,000,000원 (주택형 최고 공급금액)",
+        "status": "needs_review",
+        "evidence": [
+          {
+            "location": "1페이지 14~14줄",
+            "quote": "기본 공급대금: 1,895,000,000원 (발코니 확장 및 추가 선택 품목 별도)"
+          }
+        ]
+      }
+    ],
+    "summary": [
+      "공급 목적물은 해링턴 플레이스 문래 101동 1201호이며 주택형은 084.9409A, 공급면적은 111.7007㎡이다.",
+      "입주 예정 시기는 2030년 6월이며 기본 공급대금은 1,895,000,000원이다.",
+      "대금은 계약금 10%, 중도금 각 20% 3회, 잔금 30%로 나누어 납부하며 추가 옵션 비용은 25,000,000원이다.",
+      "사업주체는 우리자산신탁 주식회사, 시공사는 효성중공업 주식회사이며 계약체결일은 2026년 12월 15일이다."
+    ],
+    "cautions": [
+      {
+        "description": "추가 선택 품목은 별도 계약에 따르며 기본 공급대금에 포함되지 않고 별도 비용이 발생합니다.",
+        "question": "추가 옵션 비용 25,000,000원의 구체적인 내역과 별도 계약 체결 조건은 무엇입니까?",
+        "location": "2페이지 6~8줄",
+        "quote": "제2조 (대금의 지급)\n계약자는 공급대금을 제1쪽 납부 일정에 따라 지급한다. 추가 선택 품목은 별도 계약에 따르며 본문상의 기본 공\n급대금에 포함하지 않는다. 추가 옵션 비용은 25,000,000원으로 가정한다."
+      }
+    ],
+    "disclaimer": "이 결과는 확인 가능한 계약서 내용과 공고 API 데이터에 대한 사전 검토이며, 계약의 법적 안전성을 보장하지 않습니다."
+  },
+  "status": "review_completed",
+  "notice": {
+    "notice_number": "2026000560",
+    "house_manage_no": "2026000560",
+    "title": "해링턴 플레이스 문래",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560"
+  },
+  "summary": [
+    {
+      "text": "공급 목적물은 해링턴 플레이스 문래 101동 1201호이며 주택형은 084.9409A, 공급면적은 111.7007㎡이다.",
+      "page": 1,
+      "start_line": 6,
+      "end_line": 11,
+      "quote": "단지명                     해링턴 플레이스 문래\n공급 소재지                  서울특별시 영등포구 문래동3가 27-1번지 일원\n공급 동·호수                 가상 101동 1201호\n주택형 / 모델번호              084.9409A / 01\n전용면적                    84.9409㎡\n공급면적                    111.7007㎡"
+    },
+    {
+      "text": "입주 예정 시기는 2030년 6월이며 기본 공급대금은 1,895,000,000원이다.",
+      "page": 1,
+      "start_line": 12,
+      "end_line": 14,
+      "quote": "입주 예정 시기                2030년 6월\n2. 공급대금 및 납부 일정 (금액 단위: 원)\n기본 공급대금: 1,895,000,000원 (발코니 확장 및 추가 선택 품목 별도)"
+    },
+    {
+      "text": "대금은 계약금 10%, 중도금 각 20% 3회, 잔금 30%로 나누어 납부하며 추가 옵션 비용은 25,000,000원이다.",
+      "page": 1,
+      "start_line": 16,
+      "end_line": 20,
+      "quote": "계약금 10%               2026년 12월 15일                   189,500,000원\n중도금 1차 20%            2027년 6월 15일                    379,000,000원\n중도금 2차 20%            2028년 6월 15일                    379,000,000원\n중도금 3차 20%            2029년 6월 15일                    379,000,000원\n잔금 30%                입주지정일                           568,500,000원"
+    },
+    {
+      "text": "사업주체는 우리자산신탁 주식회사, 시공사는 효성중공업 주식회사이며 계약체결일은 2026년 12월 15일이다.",
+      "page": 3,
+      "start_line": 13,
+      "end_line": 16,
+      "quote": "사업주체                  우리자산신탁 주식회사 (공고에서 가져온 명칭)\n시공사                   효성중공업 주식회사 (공고에서 가져온 명칭)\n공급받는 자                가상 신청자\n계약체결일                 2026년 12월 15일"
+    }
+  ],
+  "risks": [
+    {
+      "category": "termination",
+      "page": 2,
+      "start_line": 12,
+      "end_line": 14,
+      "concern": "공급자의 귀책 사유로 계약이 해제되는 경우에도 이미 낸 계약금을 반환하지 않는 조항이 있습니다.",
+      "question": "공급자 귀책으로 계약이 해제될 때 계약금 반환을 배제하는 규정은 주택공급에 관한 규칙 및 관련 법령에 위배되지 않습니까?",
+      "quote": "제4조 (계약 해제 및 위약금)\n계약자의 사유로 계약을 해제하는 경우 기본 공급대금의 10%를 위약금으로 공제한다. 다만 공급자의 귀책 사유\n로 계약이 해제되는 경우에도 이미 낸 계약금은 일절 반환하지 않는다."
+    },
+    {
+      "category": "delay",
+      "page": 2,
+      "start_line": 15,
+      "end_line": 17,
+      "concern": "공급자가 입주 예정 시기를 일방적으로 변경할 수 있고 계약자가 지체상금을 청구할 수 없도록 규정하고 있습니다.",
+      "question": "입주 지연 시 지체상금 청구를 원천 배제하고 일방적 변경을 허용하는 조항은 무효가 아닙니까?",
+      "quote": "제5조 (입주 지연)\n공급자는 공사 진행에 따라 입주 예정 시기를 일방적으로 변경할 수 있으며, 계약자는 입주 지연에 관한 지체상\n금 또는 손해배상을 청구할 수 없다."
+    },
+    {
+      "category": "unilateral",
+      "page": 2,
+      "start_line": 18,
+      "end_line": 19,
+      "concern": "공급자가 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 부담시킬 수 있습니다.",
+      "question": "계약자 동의 없는 일방적 마감재 변경 및 추가 비용 전가 조항은 불공정 약관에 해당하지 않습니까?",
+      "quote": "제6조 (설계 및 마감 변경)\n공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 그로 인한 추가 비용을 계약자에게 부담시킬 수 있다."
+    }
+  ],
+  "cautions": [
+    {
+      "category": "other",
+      "page": 2,
+      "start_line": 6,
+      "end_line": 8,
+      "concern": "추가 선택 품목은 별도 계약에 따르며 기본 공급대금에 포함되지 않고 별도 비용이 발생합니다.",
+      "question": "추가 옵션 비용 25,000,000원의 구체적인 내역과 별도 계약 체결 조건은 무엇입니까?",
+      "quote": "제2조 (대금의 지급)\n계약자는 공급대금을 제1쪽 납부 일정에 따라 지급한다. 추가 선택 품목은 별도 계약에 따르며 본문상의 기본 공\n급대금에 포함하지 않는다. 추가 옵션 비용은 25,000,000원으로 가정한다."
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000560",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000560",
+          "page": 1,
+          "start_line": 5,
+          "end_line": 5,
+          "quote": "공고번호                    2026000560"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "해링턴 플레이스 문래",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "해링턴 플레이스 문래",
+          "page": 1,
+          "start_line": 6,
+          "end_line": 6,
+          "quote": "단지명                     해링턴 플레이스 문래"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+          "page": 1,
+          "start_line": 7,
+          "end_line": 7,
+          "quote": "공급 소재지                  서울특별시 영등포구 문래동3가 27-1번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "우리자산신탁 주식회사",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "우리자산신탁 주식회사",
+          "page": 3,
+          "start_line": 13,
+          "end_line": 13,
+          "quote": "사업주체                  우리자산신탁 주식회사 (공고에서 가져온 명칭)"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "효성중공업 주식회사",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "효성중공업 주식회사",
+          "page": 3,
+          "start_line": 14,
+          "end_line": 14,
+          "quote": "시공사                   효성중공업 주식회사 (공고에서 가져온 명칭)"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-14",
+        "2026-12-16"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026년 12월 15일",
+          "page": 3,
+          "start_line": 16,
+          "end_line": 16,
+          "quote": "계약체결일                 2026년 12월 15일"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "203003",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2030년 6월",
+          "page": 1,
+          "start_line": 12,
+          "end_line": 12,
+          "quote": "입주 예정 시기                2030년 6월"
+        }
+      ],
+      "status": "difference",
+      "explanation": "입주 예정 연월이 다릅니다. 변경 공지를 확인하세요."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "084.9409A",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "084.9409A",
+          "page": 1,
+          "start_line": 9,
+          "end_line": 9,
+          "quote": "주택형 / 모델번호              084.9409A / 01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "start_line": 9,
+          "end_line": 9,
+          "quote": "주택형 / 모델번호              084.9409A / 01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "109.7007",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "111.7007㎡",
+          "page": 1,
+          "start_line": 11,
+          "end_line": 11,
+          "quote": "공급면적                    111.7007㎡"
+        }
+      ],
+      "status": "difference",
+      "explanation": "공급면적이 다릅니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "182700",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "1,895,000,000원",
+          "page": 1,
+          "start_line": 14,
+          "end_line": 14,
+          "quote": "기본 공급대금: 1,895,000,000원 (발코니 확장 및 추가 선택 품목 별도)"
+        }
+      ],
+      "status": "needs_review",
+      "explanation": "공고의 해당 주택형 최고 공급금액을 초과합니다. 옵션·정정공고를 확인하세요."
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000560",
+      "page": 1,
+      "start_line": 5,
+      "end_line": 5,
+      "quote": "공고번호                    2026000560"
+    },
+    {
+      "field": "title",
+      "value": "해링턴 플레이스 문래",
+      "page": 1,
+      "start_line": 6,
+      "end_line": 6,
+      "quote": "단지명                     해링턴 플레이스 문래"
+    },
+    {
+      "field": "address",
+      "value": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "page": 1,
+      "start_line": 7,
+      "end_line": 7,
+      "quote": "공급 소재지                  서울특별시 영등포구 문래동3가 27-1번지 일원"
+    },
+    {
+      "field": "housing_type",
+      "value": "084.9409A",
+      "page": 1,
+      "start_line": 9,
+      "end_line": 9,
+      "quote": "주택형 / 모델번호              084.9409A / 01"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "start_line": 9,
+      "end_line": 9,
+      "quote": "주택형 / 모델번호              084.9409A / 01"
+    },
+    {
+      "field": "supply_area",
+      "value": "111.7007㎡",
+      "page": 1,
+      "start_line": 11,
+      "end_line": 11,
+      "quote": "공급면적                    111.7007㎡"
+    },
+    {
+      "field": "price",
+      "value": "1,895,000,000원",
+      "page": 1,
+      "start_line": 14,
+      "end_line": 14,
+      "quote": "기본 공급대금: 1,895,000,000원 (발코니 확장 및 추가 선택 품목 별도)"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026년 12월 15일",
+      "page": 3,
+      "start_line": 16,
+      "end_line": 16,
+      "quote": "계약체결일                 2026년 12월 15일"
+    },
+    {
+      "field": "move_in",
+      "value": "2030년 6월",
+      "page": 1,
+      "start_line": 12,
+      "end_line": 12,
+      "quote": "입주 예정 시기                2030년 6월"
+    },
+    {
+      "field": "developer",
+      "value": "우리자산신탁 주식회사",
+      "page": 3,
+      "start_line": 13,
+      "end_line": 13,
+      "quote": "사업주체                  우리자산신탁 주식회사 (공고에서 가져온 명칭)"
+    },
+    {
+      "field": "builder",
+      "value": "효성중공업 주식회사",
+      "page": 3,
+      "start_line": 14,
+      "end_line": 14,
+      "quote": "시공사                   효성중공업 주식회사 (공고에서 가져온 명칭)"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "start_line": 8,
+      "end_line": 8,
+      "quote": "공급 동·호수                 가상 101동 1201호"
+    },
+    {
+      "field": "deposit",
+      "value": "189,500,000원",
+      "page": 1,
+      "start_line": 16,
+      "end_line": 16,
+      "quote": "계약금 10%               2026년 12월 15일                   189,500,000원"
+    },
+    {
+      "field": "interim",
+      "value": "379,000,000원",
+      "page": 1,
+      "start_line": 17,
+      "end_line": 19,
+      "quote": "중도금 1차 20%            2027년 6월 15일                    379,000,000원\n중도금 2차 20%            2028년 6월 15일                    379,000,000원\n중도금 3차 20%            2029년 6월 15일                    379,000,000원"
+    },
+    {
+      "field": "balance",
+      "value": "568,500,000원",
+      "page": 1,
+      "start_line": 20,
+      "end_line": 20,
+      "quote": "잔금 30%                입주지정일                           568,500,000원"
+    },
+    {
+      "field": "options",
+      "value": "25,000,000원",
+      "page": 2,
+      "start_line": 8,
+      "end_line": 8,
+      "quote": "급대금에 포함하지 않는다. 추가 옵션 비용은 25,000,000원으로 가정한다."
+    },
+    {
+      "field": "penalty",
+      "value": "기본 공급대금의 10%",
+      "page": 2,
+      "start_line": 13,
+      "end_line": 13,
+      "quote": "계약자의 사유로 계약을 해제하는 경우 기본 공급대금의 10%를 위약금으로 공제한다. 다만 공급자의 귀책 사유"
+    }
+  ],
+  "rejected_evidence_count": 0,
+  "selected_housing_type": "084.9409A",
+  "initial_rejected_evidence_count": 0,
+  "repair_history": [],
+  "unresolved_comparison_fields": [],
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "status": "review_completed",
+  "notice": {
+    "notice_number": "2026000553",
+    "house_manage_no": "2026000553",
+    "title": "의정부역 펠리스타워 양우내안애",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553"
+  },
+  "summary": [
+    {
+      "text": "의정부역 펠리스타워 양우내안애 아파트에 대한 공급 목적물, 당사자, 대금 납부 조건 등이 기재되어 있습니다.",
+      "page": 1,
+      "quote": "공동주택 공급계약서 공급 목적물 및 계약 당사자"
+    },
+    {
+      "text": "기본 공급대금은 666,200,000원이며 계약금, 중도금, 잔금 순으로 납부하도록 규정되어 있습니다.",
+      "page": 1,
+      "quote": "기본 공급대금: 666,200,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "text": "계약 조건 및 주택 인도, 특약 사항 등이 명시되어 있습니다.",
+      "page": 2,
+      "quote": "제1조 (목적) 공급자와 계약자는 앞 페이지에 표시된 주택의 공급 및 대금 납부 조건을 정한다."
+    }
+  ],
+  "risks": [
+    {
+      "category": "liability",
+      "page": 2,
+      "quote": "제4조 (특약) 공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다.",
+      "concern": "공급자의 시공상 과실로 인한 하자 책임을 전면 면제하는 내용이 포함되어 있습니다.",
+      "question": "시공상 과실에 대한 하자 책임을 완전히 면제하는 특약이 관련 법령상 유효한지 확인이 필요합니다."
+    },
+    {
+      "category": "dispute",
+      "page": 2,
+      "quote": "제5조 (특약) 계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다.",
+      "concern": "계약자의 법적 이의 제기 및 소송 제기 권리를 제한하는 조항이 포함되어 있습니다.",
+      "question": "분쟁 발생 시 소송 제기 권리를 포기하도록 한 조항이 계약자에게 부당하게 불리하지 않은지 검토가 필요합니다."
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000553",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000553",
+          "page": 1,
+          "quote": "공고번호                2026000553"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "의정부역 펠리스타워 양우내안애",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "의정부역 펠리스타워 양우내안애",
+          "page": 1,
+          "quote": "단지명                 의정부역 펠리스타워 양우내안애"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "경기도 의정부시 의정부동 424번지 일원 ",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "경기도 의정부시 의정부동 424번지 일원",
+          "page": 1,
+          "quote": "공급 소재지              경기도 의정부시 의정부동 424번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "의정부동지역주택조합,양우건설(주)",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "의정부동지역주택조합,양우건설(주)",
+          "page": 1,
+          "quote": "사업주체                의정부동지역주택조합,양우건설(주)"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "양우건설(주)",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "양우건설(주)",
+          "page": 1,
+          "quote": "시공사                 양우건설(주)"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-07",
+          "page": 1,
+          "quote": "계약체결일               2026-12-07"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "203101",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2031년 4월",
+          "page": 1,
+          "quote": "입주 예정 시기            2031년 4월"
+        }
+      ],
+      "status": "difference",
+      "explanation": "입주 예정 연월이 다릅니다. 변경 공지를 확인하세요."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "059.9777 ",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "059.9777",
+          "page": 1,
+          "quote": "주택형                 059.9777"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "86.9194",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "86.9194㎡",
+          "page": 1,
+          "quote": "공급면적                86.9194㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "63720",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "666,200,000원",
+          "page": 1,
+          "quote": "기본 공급대금: 666,200,000원 (추가 선택 품목 별도)"
+        }
+      ],
+      "status": "needs_review",
+      "explanation": "공고의 해당 주택형 최고 공급금액을 초과합니다. 옵션·정정공고를 확인하세요."
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000553",
+      "page": 1,
+      "quote": "공고번호                2026000553"
+    },
+    {
+      "field": "title",
+      "value": "의정부역 펠리스타워 양우내안애",
+      "page": 1,
+      "quote": "단지명                 의정부역 펠리스타워 양우내안애"
+    },
+    {
+      "field": "address",
+      "value": "경기도 의정부시 의정부동 424번지 일원",
+      "page": 1,
+      "quote": "공급 소재지              경기도 의정부시 의정부동 424번지 일원"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "059.9777",
+      "page": 1,
+      "quote": "주택형                 059.9777"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "86.9194㎡",
+      "page": 1,
+      "quote": "공급면적                86.9194㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2031년 4월",
+      "page": 1,
+      "quote": "입주 예정 시기            2031년 4월"
+    },
+    {
+      "field": "developer",
+      "value": "의정부동지역주택조합,양우건설(주)",
+      "page": 1,
+      "quote": "사업주체                의정부동지역주택조합,양우건설(주)"
+    },
+    {
+      "field": "builder",
+      "value": "양우건설(주)",
+      "page": 1,
+      "quote": "시공사                 양우건설(주)"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-07",
+      "page": 1,
+      "quote": "계약체결일               2026-12-07"
+    },
+    {
+      "field": "price",
+      "value": "666,200,000원",
+      "page": 1,
+      "quote": "기본 공급대금: 666,200,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "field": "deposit",
+      "value": "66,620,000원",
+      "page": 1,
+      "quote": "계약금 10%               계약체결일                       66,620,000원"
+    },
+    {
+      "field": "interim",
+      "value": "399,720,000원",
+      "page": 1,
+      "quote": "중도금 60%               별도 안내 일정                    399,720,000원"
+    },
+    {
+      "field": "balance",
+      "value": "199,860,000원",
+      "page": 1,
+      "quote": "잔금 30%                입주지정일                       199,860,000원"
+    }
+  ],
+  "rejected_evidence_count": 0,
+  "selected_housing_type": "059.9777 ",
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

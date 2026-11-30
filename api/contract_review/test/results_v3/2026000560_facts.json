@@ -1,0 +1,386 @@
+{
+  "status": "manual_review",
+  "notice": {
+    "notice_number": "2026000560",
+    "house_manage_no": "2026000560",
+    "title": "해링턴 플레이스 문래",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560"
+  },
+  "summary": [
+    {
+      "text": "공급자는 잔금 납부 및 관련 절차 완료 후 주택 인도 및 등기 서류를 제공하며, 추가 선택 품목은 별도 서면 합의로 진행함.",
+      "page": 2,
+      "start_line": 3,
+      "end_line": 8,
+      "quote": "제1조 (목적)\n공급자와 계약자는 앞 페이지에 표시된 주택의 공급 및 대금 납부 조건을 정한다.\n제2조 (대금 및 선택품목)\n계약자는 앞 페이지 납부표에 따라 공급대금을 납부한다. 선택품목은 별도 서면 합의로 정한다.\n제3조 (주택 인도)\n공급자는 잔금 납부와 관계 법령에 따른 절차가 완료되면 주택 인도 및 등기에 필요한 서류를 제공한다."
+    },
+    {
+      "text": "계약 해제, 입주 일정 변경, 하자보수 및 분쟁 발생 시 관련 법령과 당사자 간의 협의 또는 절차에 따르도록 규정함.",
+      "page": 2,
+      "start_line": 9,
+      "end_line": 14,
+      "quote": "제4조 (해제 및 환급)\n해제 시 각 당사자의 귀책 사유 및 관련 법령에 따라 정산하며, 환급금은 약정한 방법으로 반환한다.\n제5조 (입주 및 변경)\n입주 일정 및 주요 계약 조건 변경은 사전에 안내하고 관련 법령과 당사자 합의에 따른다.\n제6조 (하자 및 분쟁)\n하자보수는 법령에 따른다. 분쟁이 발생하면 협의하거나 법령에 따른 해결 절차를 이용할 수 있다."
+    }
+  ],
+  "risks": [],
+  "cautions": [
+    {
+      "category": "other",
+      "page": 1,
+      "start_line": 18,
+      "end_line": 18,
+      "concern": "중도금 납부 시기가 구체적 날짜가 아닌 '별도 안내 일정'으로 기재되어 있음.",
+      "question": "중도금 납부 일정의 구체적인 예정일과 안내 방식은 어떻게 확정되는지 확인할 수 있습니까?",
+      "quote": "중도금 60%               별도 안내 일정                    1,096,200,000원"
+    },
+    {
+      "category": "other",
+      "page": 2,
+      "start_line": 5,
+      "end_line": 6,
+      "concern": "선택품목 비용이 기본 공급대금에 포함되지 않고 별도 서면 합의로 정해짐.",
+      "question": "추가 선택 품목의 종류별 예상 비용과 구체적인 계약 체결 시점은 언제입니까?",
+      "quote": "제2조 (대금 및 선택품목)\n계약자는 앞 페이지 납부표에 따라 공급대금을 납부한다. 선택품목은 별도 서면 합의로 정한다."
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000560",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000560",
+          "page": 1,
+          "start_line": 4,
+          "end_line": 4,
+          "quote": "공고번호                2026000560"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "해링턴 플레이스 문래",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "해링턴 플레이스 문래",
+          "page": 1,
+          "start_line": 5,
+          "end_line": 5,
+          "quote": "단지명                 해링턴 플레이스 문래"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+          "page": 1,
+          "start_line": 6,
+          "end_line": 6,
+          "quote": "공급 소재지              서울특별시 영등포구 문래동3가 27-1번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "우리자산신탁 주식회사",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "우리자산신탁 주식회사",
+          "page": 1,
+          "start_line": 12,
+          "end_line": 12,
+          "quote": "사업주체                우리자산신탁 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "효성중공업 주식회사",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "효성중공업 주식회사",
+          "page": 1,
+          "start_line": 13,
+          "end_line": 13,
+          "quote": "시공사                 효성중공업 주식회사"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-14",
+        "2026-12-16"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-14",
+          "page": 1,
+          "start_line": 14,
+          "end_line": 14,
+          "quote": "계약체결일               2026-12-14"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "203003",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2030년 3월",
+          "page": 1,
+          "start_line": 11,
+          "end_line": 11,
+          "quote": "입주 예정 시기            2030년 3월"
+        }
+      ],
+      "status": "matched",
+      "explanation": "입주 예정 연월이 일치합니다."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "084.9409A",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "084.9409A",
+          "page": 1,
+          "start_line": 8,
+          "end_line": 8,
+          "quote": "주택형                 084.9409A"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "start_line": 9,
+          "end_line": 9,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "109.7007",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "109.7007㎡",
+          "page": 1,
+          "start_line": 10,
+          "end_line": 10,
+          "quote": "공급면적                109.7007㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "182700",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "1,827,000,000원",
+          "page": 1,
+          "start_line": 15,
+          "end_line": 15,
+          "quote": "기본 공급대금: 1,827,000,000원 (추가 선택 품목 별도)"
+        }
+      ],
+      "status": "within_maximum",
+      "explanation": "최고 공급금액 이내입니다. 동·호별 실제 분양가 일치는 공고문에서 확인해야 합니다."
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000560",
+      "page": 1,
+      "start_line": 4,
+      "end_line": 4,
+      "quote": "공고번호                2026000560"
+    },
+    {
+      "field": "title",
+      "value": "해링턴 플레이스 문래",
+      "page": 1,
+      "start_line": 5,
+      "end_line": 5,
+      "quote": "단지명                 해링턴 플레이스 문래"
+    },
+    {
+      "field": "address",
+      "value": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+      "page": 1,
+      "start_line": 6,
+      "end_line": 6,
+      "quote": "공급 소재지              서울특별시 영등포구 문래동3가 27-1번지 일원"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "start_line": 7,
+      "end_line": 7,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "084.9409A",
+      "page": 1,
+      "start_line": 8,
+      "end_line": 8,
+      "quote": "주택형                 084.9409A"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "start_line": 9,
+      "end_line": 9,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "109.7007㎡",
+      "page": 1,
+      "start_line": 10,
+      "end_line": 10,
+      "quote": "공급면적                109.7007㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2030년 3월",
+      "page": 1,
+      "start_line": 11,
+      "end_line": 11,
+      "quote": "입주 예정 시기            2030년 3월"
+    },
+    {
+      "field": "developer",
+      "value": "우리자산신탁 주식회사",
+      "page": 1,
+      "start_line": 12,
+      "end_line": 12,
+      "quote": "사업주체                우리자산신탁 주식회사"
+    },
+    {
+      "field": "builder",
+      "value": "효성중공업 주식회사",
+      "page": 1,
+      "start_line": 13,
+      "end_line": 13,
+      "quote": "시공사                 효성중공업 주식회사"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-14",
+      "page": 1,
+      "start_line": 14,
+      "end_line": 14,
+      "quote": "계약체결일               2026-12-14"
+    },
+    {
+      "field": "price",
+      "value": "1,827,000,000원",
+      "page": 1,
+      "start_line": 15,
+      "end_line": 15,
+      "quote": "기본 공급대금: 1,827,000,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "field": "deposit",
+      "value": "182,700,000원",
+      "page": 1,
+      "start_line": 17,
+      "end_line": 17,
+      "quote": "계약금 10%               계약체결일                       182,700,000원"
+    },
+    {
+      "field": "interim",
+      "value": "1,096,200,000원",
+      "page": 1,
+      "start_line": 18,
+      "end_line": 18,
+      "quote": "중도금 60%               별도 안내 일정                    1,096,200,000원"
+    },
+    {
+      "field": "balance",
+      "value": "548,100,000원",
+      "page": 1,
+      "start_line": 19,
+      "end_line": 19,
+      "quote": "잔금 30%                입주지정일                       548,100,000원"
+    }
+  ],
+  "rejected_evidence_count": 1,
+  "selected_housing_type": "084.9409A",
+  "initial_rejected_evidence_count": 1,
+  "repair_history": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "requested_fields": [],
+      "recovered_fields": [],
+      "invalid_repair_items": 0,
+      "unresolved_evidence": 1
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "requested_fields": [],
+      "recovered_fields": [],
+      "invalid_repair_items": 1,
+      "unresolved_evidence": 1
+    }
+  ],
+  "unresolved_comparison_fields": [],
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

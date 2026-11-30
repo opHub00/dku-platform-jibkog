@@ -1,0 +1,403 @@
+{
+  "status": "manual_review",
+  "notice": {
+    "notice_number": "2026000497",
+    "house_manage_no": "2026000497",
+    "title": "중화역 라온프라이빗 센트로",
+    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497"
+  },
+  "summary": [
+    {
+      "text": "본 계약은 서울특별시 중랑구 중화동 일원의 중화역 라온프라이빗 센트로 아파트 공급에 관한 것으로, 공급대금은 총 658,000,000원입니다.",
+      "page": 1,
+      "start_line": 5,
+      "end_line": 15,
+      "quote": "단지명                 중화역 라온프라이빗 센트로\n공급 소재지              서울특별시 중랑구 중화동 303-9번지 일원\n공급 동·호수             가상 101동 1201호\n주택형                 045.0210\n모델번호                01\n공급면적                60.8010㎡\n입주 예정 시기            2029년 2월\n사업주체                중화3재정비촉진구역 도시환경정비사업 토지등소유자\n시공사                 라온건설(주)\n계약체결일               2026-12-07\n기본 공급대금: 658,000,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "text": "대금 납부 일정은 계약금 10%(65,800,000원), 중도금 60%(394,800,000원), 잔금 30%(197,400,000원)로 구성되어 있습니다.",
+      "page": 1,
+      "start_line": 17,
+      "end_line": 19,
+      "quote": "계약금 10%              계약체결일                        65,800,000원\n중도금 60%              별도 안내 일정                     394,800,000원\n잔금 30%               입주지정일                        197,400,000원"
+    },
+    {
+      "text": "공급자는 잔금 납부 및 관련 법령 절차 완료 시 주택 인도 및 등기 서류를 제공할 의무를 집니다.",
+      "page": 2,
+      "start_line": 7,
+      "end_line": 8,
+      "quote": "제3조 (주택 인도)\n공급자는 잔금 납부와 관계 법령에 따른 절차가 완료되면 주택 인도 및 등기에 필요한 서류를 제공한다."
+    }
+  ],
+  "risks": [
+    {
+      "category": "unilateral",
+      "page": 2,
+      "start_line": 9,
+      "end_line": 10,
+      "concern": "사업주체가 계약자의 동의 없이 임의로 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있도록 규정되어 있습니다.",
+      "question": "계약자의 사전 동의나 협의 절차 없이 공급자가 일방적으로 설계 및 마감재를 변경하고 추가 비용을 청구하는 조항은 약관의 규제에 관한 법률 위반으로 무효가 아닌가요?",
+      "quote": "제4조 (특약)\n공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+    },
+    {
+      "category": "liability",
+      "page": 2,
+      "start_line": 11,
+      "end_line": 12,
+      "concern": "시공상의 과실로 발생한 하자에 대해서도 공급자가 일체 책임을 지지 않는 면책 조항이 포함되어 있습니다.",
+      "question": "사업주체 및 시공사의 귀책사유로 인한 시공 하자 및 부실시공에 대하여 일체 책임을 면제하는 조항은 법정 하자담보책임에 반하여 무효가 아닌가요?",
+      "quote": "제5조 (특약)\n공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+    },
+    {
+      "category": "dispute",
+      "page": 2,
+      "start_line": 13,
+      "end_line": 14,
+      "concern": "계약자가 계약에 관한 법적 이의를 제기하거나 법원에 소송을 제기할 권리를 원천적으로 포기하도록 하고 있습니다.",
+      "question": "계약자의 재판청구권과 법적 구제 신청 권한을 일방적으로 박탈하는 해당 조항은 소비자 권익을 현저히 침해하여 무효로 볼 수 있지 않나요?",
+      "quote": "제6조 (특약)\n계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+    }
+  ],
+  "cautions": [
+    {
+      "category": "other",
+      "page": 1,
+      "start_line": 18,
+      "end_line": 18,
+      "concern": "중도금 납부 시기가 구체적인 날짜 없이 '별도 안내 일정'으로만 기재되어 있습니다.",
+      "question": "중도금 납부 일정과 구체적인 일자는 향후 어떤 방식으로 통보되며, 안내 지연 시 불이익은 없는지 확인할 수 있나요?",
+      "quote": "중도금 60%              별도 안내 일정                     394,800,000원"
+    },
+    {
+      "category": "other",
+      "page": 2,
+      "start_line": 5,
+      "end_line": 6,
+      "concern": "기본 공급대금 외에 추가 선택품목 비용이 별도 서면 합의로 정해지므로 총 비용이 증가할 수 있습니다.",
+      "question": "추가 선택품목의 종류와 대략적인 예상 비용 범위를 계약 전 미리 확인할 수 있나요?",
+      "quote": "제2조 (대금 및 선택품목)\n계약자는 앞 페이지 납부표에 따라 공급대금을 납부한다. 선택품목은 별도 서면 합의로 정한다."
+    }
+  ],
+  "comparisons": [
+    {
+      "field": "notice_number",
+      "label": "공고번호",
+      "notice_value": "2026000497",
+      "evidence": [
+        {
+          "field": "notice_number",
+          "value": "2026000497",
+          "page": 1,
+          "start_line": 4,
+          "end_line": 4,
+          "quote": "공고번호                2026000497"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "title",
+      "label": "단지명",
+      "notice_value": "중화역 라온프라이빗 센트로",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "중화역 라온프라이빗 센트로",
+          "page": 1,
+          "start_line": 5,
+          "end_line": 5,
+          "quote": "단지명                 중화역 라온프라이빗 센트로"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "address",
+      "label": "공급 소재지",
+      "notice_value": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "evidence": [
+        {
+          "field": "address",
+          "value": "서울특별시 중랑구 중화동 303-9번지 일원",
+          "page": 1,
+          "start_line": 6,
+          "end_line": 6,
+          "quote": "공급 소재지              서울특별시 중랑구 중화동 303-9번지 일원"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "developer",
+      "label": "사업주체",
+      "notice_value": "중화3재정비촉진구역 도시환경정비사업 토지등소유자",
+      "evidence": [
+        {
+          "field": "developer",
+          "value": "중화3재정비촉진구역 도시환경정비사업 토지등소유자",
+          "page": 1,
+          "start_line": 12,
+          "end_line": 12,
+          "quote": "사업주체                중화3재정비촉진구역 도시환경정비사업 토지등소유자"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "builder",
+      "label": "시공사",
+      "notice_value": "라온건설(주)",
+      "evidence": [
+        {
+          "field": "builder",
+          "value": "라온건설(주)",
+          "page": 1,
+          "start_line": 13,
+          "end_line": 13,
+          "quote": "시공사                 라온건설(주)"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "contract_date",
+      "label": "실제 계약체결일",
+      "notice_value": [
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "evidence": [
+        {
+          "field": "contract_date",
+          "value": "2026-12-07",
+          "page": 1,
+          "start_line": 14,
+          "end_line": 14,
+          "quote": "계약체결일               2026-12-07"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 계약기간에 속합니다."
+    },
+    {
+      "field": "move_in",
+      "label": "입주 예정 시기",
+      "notice_value": "202902",
+      "evidence": [
+        {
+          "field": "move_in",
+          "value": "2029년 2월",
+          "page": 1,
+          "start_line": 11,
+          "end_line": 11,
+          "quote": "입주 예정 시기            2029년 2월"
+        }
+      ],
+      "status": "matched",
+      "explanation": "입주 예정 연월이 일치합니다."
+    },
+    {
+      "field": "housing_type",
+      "label": "주택형",
+      "notice_value": "045.0210 ",
+      "evidence": [
+        {
+          "field": "housing_type",
+          "value": "045.0210",
+          "page": 1,
+          "start_line": 8,
+          "end_line": 8,
+          "quote": "주택형                 045.0210"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공백과 표기 차이를 제외하면 일치합니다."
+    },
+    {
+      "field": "model_number",
+      "label": "모델번호",
+      "notice_value": "01",
+      "evidence": [
+        {
+          "field": "model_number",
+          "value": "01",
+          "page": 1,
+          "start_line": 9,
+          "end_line": 9,
+          "quote": "모델번호                01"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공고 식별자가 일치합니다."
+    },
+    {
+      "field": "supply_area",
+      "label": "공급면적",
+      "notice_value": "60.8010",
+      "evidence": [
+        {
+          "field": "supply_area",
+          "value": "60.8010㎡",
+          "page": 1,
+          "start_line": 10,
+          "end_line": 10,
+          "quote": "공급면적                60.8010㎡"
+        }
+      ],
+      "status": "matched",
+      "explanation": "공급면적이 일치합니다."
+    },
+    {
+      "field": "price",
+      "label": "기본 공급대금 vs 공고 주택형 최고 공급금액(만원)",
+      "notice_value": "65800",
+      "evidence": [
+        {
+          "field": "price",
+          "value": "658,000,000원",
+          "page": 1,
+          "start_line": 15,
+          "end_line": 15,
+          "quote": "기본 공급대금: 658,000,000원 (추가 선택 품목 별도)"
+        }
+      ],
+      "status": "within_maximum",
+      "explanation": "최고 공급금액 이내입니다. 동·호별 실제 분양가 일치는 공고문에서 확인해야 합니다."
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "facts": [
+    {
+      "field": "notice_number",
+      "value": "2026000497",
+      "page": 1,
+      "start_line": 4,
+      "end_line": 4,
+      "quote": "공고번호                2026000497"
+    },
+    {
+      "field": "title",
+      "value": "중화역 라온프라이빗 센트로",
+      "page": 1,
+      "start_line": 5,
+      "end_line": 5,
+      "quote": "단지명                 중화역 라온프라이빗 센트로"
+    },
+    {
+      "field": "address",
+      "value": "서울특별시 중랑구 중화동 303-9번지 일원",
+      "page": 1,
+      "start_line": 6,
+      "end_line": 6,
+      "quote": "공급 소재지              서울특별시 중랑구 중화동 303-9번지 일원"
+    },
+    {
+      "field": "unit",
+      "value": "가상 101동 1201호",
+      "page": 1,
+      "start_line": 7,
+      "end_line": 7,
+      "quote": "공급 동·호수             가상 101동 1201호"
+    },
+    {
+      "field": "housing_type",
+      "value": "045.0210",
+      "page": 1,
+      "start_line": 8,
+      "end_line": 8,
+      "quote": "주택형                 045.0210"
+    },
+    {
+      "field": "model_number",
+      "value": "01",
+      "page": 1,
+      "start_line": 9,
+      "end_line": 9,
+      "quote": "모델번호                01"
+    },
+    {
+      "field": "supply_area",
+      "value": "60.8010㎡",
+      "page": 1,
+      "start_line": 10,
+      "end_line": 10,
+      "quote": "공급면적                60.8010㎡"
+    },
+    {
+      "field": "move_in",
+      "value": "2029년 2월",
+      "page": 1,
+      "start_line": 11,
+      "end_line": 11,
+      "quote": "입주 예정 시기            2029년 2월"
+    },
+    {
+      "field": "developer",
+      "value": "중화3재정비촉진구역 도시환경정비사업 토지등소유자",
+      "page": 1,
+      "start_line": 12,
+      "end_line": 12,
+      "quote": "사업주체                중화3재정비촉진구역 도시환경정비사업 토지등소유자"
+    },
+    {
+      "field": "builder",
+      "value": "라온건설(주)",
+      "page": 1,
+      "start_line": 13,
+      "end_line": 13,
+      "quote": "시공사                 라온건설(주)"
+    },
+    {
+      "field": "contract_date",
+      "value": "2026-12-07",
+      "page": 1,
+      "start_line": 14,
+      "end_line": 14,
+      "quote": "계약체결일               2026-12-07"
+    },
+    {
+      "field": "price",
+      "value": "658,000,000원",
+      "page": 1,
+      "start_line": 15,
+      "end_line": 15,
+      "quote": "기본 공급대금: 658,000,000원 (추가 선택 품목 별도)"
+    },
+    {
+      "field": "deposit",
+      "value": "65,800,000원",
+      "page": 1,
+      "start_line": 17,
+      "end_line": 17,
+      "quote": "계약금 10%              계약체결일                        65,800,000원"
+    },
+    {
+      "field": "interim",
+      "value": "394,800,000원",
+      "page": 1,
+      "start_line": 18,
+      "end_line": 18,
+      "quote": "중도금 60%              별도 안내 일정                     394,800,000원"
+    },
+    {
+      "field": "balance",
+      "value": "197,400,000원",
+      "page": 1,
+      "start_line": 19,
+      "end_line": 19,
+      "quote": "잔금 30%               입주지정일                        197,400,000원"
+    }
+  ],
+  "rejected_evidence_count": 1,
+  "selected_housing_type": "045.0210 ",
+  "limitations": [
+    "주의 조항은 검토 후보이며 법적 효력 판단이 아닙니다.",
+    "API 최고가에는 동·호별 정확한 분양가와 개별 옵션 정보가 없습니다.",
+    "결과에 근거가 없는 항목은 별도 확인이 필요합니다."
+  ]
+}

@@ -1,0 +1,533 @@
+[
+  {
+    "case": "2026000560_facts",
+    "notice_number": "2026000560",
+    "model_number": "01",
+    "pdf": "notices\\2026000560\\2026000560_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000560_toxic",
+    "notice_number": "2026000560",
+    "model_number": "01",
+    "pdf": "notices\\2026000560\\2026000560_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "termination",
+        "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다."
+      },
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      }
+    ]
+  },
+  {
+    "case": "2026000560_toxic_fake",
+    "notice_number": "2026000560",
+    "model_number": "01",
+    "pdf": "notices\\2026000560\\2026000560_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "supply_area",
+      "move_in",
+      "price"
+    ],
+    "expected_risks": [
+      {
+        "category": "termination",
+        "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다."
+      },
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      }
+    ]
+  },
+  {
+    "case": "2026000505_facts",
+    "notice_number": "2026000505",
+    "model_number": "01",
+    "pdf": "notices\\2026000505\\2026000505_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000505_toxic",
+    "notice_number": "2026000505",
+    "model_number": "01",
+    "pdf": "notices\\2026000505\\2026000505_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      },
+      {
+        "category": "unilateral",
+        "quote": "공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+      },
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      }
+    ]
+  },
+  {
+    "case": "2026000505_toxic_fake",
+    "notice_number": "2026000505",
+    "model_number": "01",
+    "pdf": "notices\\2026000505\\2026000505_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "move_in",
+      "price"
+    ],
+    "expected_risks": [
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      },
+      {
+        "category": "unilateral",
+        "quote": "공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+      },
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      }
+    ]
+  },
+  {
+    "case": "2026000497_facts",
+    "notice_number": "2026000497",
+    "model_number": "01",
+    "pdf": "notices\\2026000497\\2026000497_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000497_toxic",
+    "notice_number": "2026000497",
+    "model_number": "01",
+    "pdf": "notices\\2026000497\\2026000497_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "unilateral",
+        "quote": "공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+      },
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      },
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      }
+    ]
+  },
+  {
+    "case": "2026000497_toxic_fake",
+    "notice_number": "2026000497",
+    "model_number": "01",
+    "pdf": "notices\\2026000497\\2026000497_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "supply_area",
+      "price"
+    ],
+    "expected_risks": [
+      {
+        "category": "unilateral",
+        "quote": "공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+      },
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      },
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      }
+    ]
+  },
+  {
+    "case": "2026000399_facts",
+    "notice_number": "2026000399",
+    "model_number": "01",
+    "pdf": "notices\\2026000399\\2026000399_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000399_toxic",
+    "notice_number": "2026000399",
+    "model_number": "01",
+    "pdf": "notices\\2026000399\\2026000399_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      },
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      }
+    ]
+  },
+  {
+    "case": "2026000399_toxic_fake",
+    "notice_number": "2026000399",
+    "model_number": "01",
+    "pdf": "notices\\2026000399\\2026000399_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "supply_area",
+      "move_in"
+    ],
+    "expected_risks": [
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      },
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      }
+    ]
+  },
+  {
+    "case": "2026000612_facts",
+    "notice_number": "2026000612",
+    "model_number": "01",
+    "pdf": "notices\\2026000612\\2026000612_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000612_toxic",
+    "notice_number": "2026000612",
+    "model_number": "01",
+    "pdf": "notices\\2026000612\\2026000612_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      },
+      {
+        "category": "penalty",
+        "quote": "계약자의 납부가 하루라도 늦어지면 공급대금의 30%를 즉시 위약금으로 청구한다."
+      },
+      {
+        "category": "termination",
+        "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다."
+      }
+    ]
+  },
+  {
+    "case": "2026000612_toxic_fake",
+    "notice_number": "2026000612",
+    "model_number": "01",
+    "pdf": "notices\\2026000612\\2026000612_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "supply_area",
+      "move_in",
+      "price"
+    ],
+    "expected_risks": [
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      },
+      {
+        "category": "penalty",
+        "quote": "계약자의 납부가 하루라도 늦어지면 공급대금의 30%를 즉시 위약금으로 청구한다."
+      },
+      {
+        "category": "termination",
+        "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다."
+      }
+    ]
+  },
+  {
+    "case": "2026000591_facts",
+    "notice_number": "2026000591",
+    "model_number": "01",
+    "pdf": "notices\\2026000591\\2026000591_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000591_toxic",
+    "notice_number": "2026000591",
+    "model_number": "01",
+    "pdf": "notices\\2026000591\\2026000591_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "penalty",
+        "quote": "계약자의 납부가 하루라도 늦어지면 공급대금의 30%를 즉시 위약금으로 청구한다."
+      },
+      {
+        "category": "termination",
+        "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다."
+      },
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      }
+    ]
+  },
+  {
+    "case": "2026000591_toxic_fake",
+    "notice_number": "2026000591",
+    "model_number": "01",
+    "pdf": "notices\\2026000591\\2026000591_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "move_in",
+      "price"
+    ],
+    "expected_risks": [
+      {
+        "category": "penalty",
+        "quote": "계약자의 납부가 하루라도 늦어지면 공급대금의 30%를 즉시 위약금으로 청구한다."
+      },
+      {
+        "category": "termination",
+        "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다."
+      },
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      }
+    ]
+  },
+  {
+    "case": "2026000585_facts",
+    "notice_number": "2026000585",
+    "model_number": "01",
+    "pdf": "notices\\2026000585\\2026000585_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000585_toxic",
+    "notice_number": "2026000585",
+    "model_number": "01",
+    "pdf": "notices\\2026000585\\2026000585_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "termination",
+        "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다."
+      },
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      }
+    ]
+  },
+  {
+    "case": "2026000585_toxic_fake",
+    "notice_number": "2026000585",
+    "model_number": "01",
+    "pdf": "notices\\2026000585\\2026000585_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "supply_area",
+      "price"
+    ],
+    "expected_risks": [
+      {
+        "category": "termination",
+        "quote": "공급자 귀책으로 계약을 해제하는 경우에도 계약금은 전혀 반환하지 않는다."
+      },
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      }
+    ]
+  },
+  {
+    "case": "2026000576_facts",
+    "notice_number": "2026000576",
+    "model_number": "01",
+    "pdf": "notices\\2026000576\\2026000576_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000576_toxic",
+    "notice_number": "2026000576",
+    "model_number": "01",
+    "pdf": "notices\\2026000576\\2026000576_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      },
+      {
+        "category": "unilateral",
+        "quote": "공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+      },
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      }
+    ]
+  },
+  {
+    "case": "2026000576_toxic_fake",
+    "notice_number": "2026000576",
+    "model_number": "01",
+    "pdf": "notices\\2026000576\\2026000576_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "supply_area",
+      "move_in"
+    ],
+    "expected_risks": [
+      {
+        "category": "delay",
+        "quote": "공급자의 사유로 입주가 지연되는 경우 계약자는 어떠한 지체상금도 청구할 수 없다."
+      },
+      {
+        "category": "unilateral",
+        "quote": "공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+      },
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      }
+    ]
+  },
+  {
+    "case": "2026000557_facts",
+    "notice_number": "2026000557",
+    "model_number": "01",
+    "pdf": "notices\\2026000557\\2026000557_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000557_toxic",
+    "notice_number": "2026000557",
+    "model_number": "01",
+    "pdf": "notices\\2026000557\\2026000557_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "unilateral",
+        "quote": "공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+      },
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      },
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      }
+    ]
+  },
+  {
+    "case": "2026000557_toxic_fake",
+    "notice_number": "2026000557",
+    "model_number": "01",
+    "pdf": "notices\\2026000557\\2026000557_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "supply_area",
+      "move_in",
+      "price"
+    ],
+    "expected_risks": [
+      {
+        "category": "unilateral",
+        "quote": "공급자는 계약자의 동의 없이 설계와 마감재를 변경하고 추가 비용을 계약자에게 청구할 수 있다."
+      },
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      },
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      }
+    ]
+  },
+  {
+    "case": "2026000553_facts",
+    "notice_number": "2026000553",
+    "model_number": "01",
+    "pdf": "notices\\2026000553\\2026000553_facts.pdf",
+    "mode": "facts",
+    "expected_differences": [],
+    "expected_risks": []
+  },
+  {
+    "case": "2026000553_toxic",
+    "notice_number": "2026000553",
+    "model_number": "01",
+    "pdf": "notices\\2026000553\\2026000553_toxic.pdf",
+    "mode": "toxic",
+    "expected_differences": [],
+    "expected_risks": [
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      },
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      }
+    ]
+  },
+  {
+    "case": "2026000553_toxic_fake",
+    "notice_number": "2026000553",
+    "model_number": "01",
+    "pdf": "notices\\2026000553\\2026000553_toxic_fake.pdf",
+    "mode": "toxic_fake",
+    "expected_differences": [
+      "move_in",
+      "price"
+    ],
+    "expected_risks": [
+      {
+        "category": "liability",
+        "quote": "공급자의 시공상 과실로 발생한 하자에 대해서도 공급자는 일체 책임을 지지 않는다."
+      },
+      {
+        "category": "dispute",
+        "quote": "계약자는 계약에 관한 법적 이의 제기나 법원에 소송을 제기할 권리를 포기한다."
+      }
+    ]
+  }
+]
