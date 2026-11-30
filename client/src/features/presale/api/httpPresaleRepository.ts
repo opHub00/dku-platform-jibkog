@@ -102,6 +102,12 @@ function listOf<T>(value: unknown, key: string, parse: (item: unknown) => T): T[
 export function createHttpPresaleRepository(): PresaleRepository {
   const listeners = new Set<() => void>();
   const emit = () => listeners.forEach((l) => l());
+  // 카탈로그 단지로 매물을 등록하면 서버에 단지가 새로 생긴다. 매물이 바뀌면 단지 목록도 다시 받게 캐시를 비운다
+  // (비우지 않으면 새 단지의 매물이 단지를 못 찾아 목록·내 매물에서 빠진다)
+  const onListingsChanged = () => {
+    complexesCache = null;
+    emit();
+  };
   let complexesCache: Promise<Complex[]> | null = null;
   let unsubscribeServer: (() => void) | null = null;
 
@@ -143,7 +149,7 @@ export function createHttpPresaleRepository(): PresaleRepository {
       // 판매자는 서버가 로그인 정보로 정한다(본문의 seller는 보내지 않는다)
       const { seller: _seller, ...rest } = input;
       const json = await apiRequest("/api/listings", { method: "POST", body: { ...rest, verification: options?.verification } });
-      emit();
+      onListingsChanged();
       return parseListing(field(json, "listing"));
     },
     async getCurrentSeller() {
@@ -165,8 +171,8 @@ export function createHttpPresaleRepository(): PresaleRepository {
     subscribe(listener) {
       listeners.add(listener);
       if (!unsubscribeServer) {
-        const offListing = onServerEvent("listing.changed", emit);
-        const offResync = onServerEvent("resync", emit);
+        const offListing = onServerEvent("listing.changed", onListingsChanged);
+        const offResync = onServerEvent("resync", onListingsChanged);
         unsubscribeServer = () => {
           offListing();
           offResync();
